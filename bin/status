@@ -1,0 +1,78 @@
+#!/bin/bash
+# Affiche l'état courant de la simulation Connect IQ, sans rien modifier ni
+# arrêter : simulateur, déploiements monkeydo, auxiliaires shell, port 1234
+# et cadran déployé.
+#
+# Utilisation : bin/status
+set -euo pipefail
+
+RACINE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PRG_LOCAL="$RACINE/mamontre/bin/mamontre.prg"
+# Système de fichiers virtuel du simulateur (dernier appareil utilisé).
+PRG_DEPLOYE="/tmp/com.garmin.connectiq/GARMIN/APPS/MEDIA/MAMONTRE.PRG"
+
+# Affiche l'intitulé et la valeur alignés sur deux colonnes.
+# Les intitulés sont complétés à la main : printf aligne sur les octets
+# et non sur les caractères, ce qui décalerait les libellés accentués.
+ligne() {
+    printf '%s: %s\n' "$1" "$2"
+}
+
+echo "=== État de la simulation Connect IQ (mamontre) ==="
+
+# --- Simulateur ---
+PID_SIMU="$(pgrep -x simulator | head -n1 || true)"
+if [[ -n "$PID_SIMU" ]]; then
+    DEPUIS="$(ps -o etime= -p "$PID_SIMU" 2>/dev/null | tr -d ' ' || true)"
+    ligne "Simulateur            " "en cours (PID $PID_SIMU${DEPUIS:+, depuis $DEPUIS})"
+else
+    ligne "Simulateur            " "arrêté"
+fi
+
+# --- Déploiements monkeydo ---
+PIDS_MONKEYDO="$(pgrep -f 'monkeybrains.jar.*MonkeyDoDeux' | tr '\n' ' ' | sed 's/ $//' || true)"
+if [[ -n "$PIDS_MONKEYDO" ]]; then
+    ligne "Déploiements monkeydo " "présent(s) (PID $PIDS_MONKEYDO)"
+else
+    ligne "Déploiements monkeydo " "aucun"
+fi
+
+# --- Auxiliaires de communication du simulateur ---
+PIDS_SHELL="$(pgrep -f 'bin/shell --transport=tcp' | tr '\n' ' ' | sed 's/ $//' || true)"
+if [[ -n "$PIDS_SHELL" ]]; then
+    ligne "Auxiliaires shell     " "actif(s) (PID $PIDS_SHELL)"
+else
+    ligne "Auxiliaires shell     " "aucun"
+fi
+
+# --- Port 1234 (dépôt des applications) ---
+LIGNE_PORT="$(ss -tlnp 2>/dev/null | awk '$4 ~ /:1234$/' || true)"
+if [[ -n "$LIGNE_PORT" ]]; then
+    TENANT="$(echo "$LIGNE_PORT" | grep -oP 'users:\(\("\K[^"]+(?=",pid=)' | head -n1 || true)"
+    PID_TENANT="$(echo "$LIGNE_PORT" | grep -oP '(?<=pid=)[0-9]+' | head -n1 || true)"
+    if [[ -n "$TENANT" && -n "$PID_TENANT" ]]; then
+        ligne "Port 1234             " "occupé par $TENANT (PID $PID_TENANT)"
+    else
+        ligne "Port 1234             " "occupé (processus détenteur non identifié)"
+    fi
+else
+    ligne "Port 1234             " "libre"
+fi
+
+# --- Cadran déployé ---
+# Le simulateur remanie le .prg lors du déploiement : on compare donc les
+# horodatages, pas le contenu. Un .prg local plus récent signifie que la
+# dernière compilation n'a pas encore été déployée.
+if [[ -f "$PRG_DEPLOYE" ]]; then
+    TAILLE="$(stat -c %s "$PRG_DEPLOYE" 2>/dev/null || echo "?")"
+    DATE_DEPLOIEMENT="$(stat -c %y "$PRG_DEPLOYE" 2>/dev/null | cut -d. -f1 || true)"
+    if [[ ! -f "$PRG_LOCAL" ]]; then
+        ligne "Cadran déployé        " "oui ($TAILLE octets, $DATE_DEPLOIEMENT) — compilation locale introuvable"
+    elif [[ "$PRG_LOCAL" -nt "$PRG_DEPLOYE" ]]; then
+        ligne "Cadran déployé        " "oui ($TAILLE octets, $DATE_DEPLOIEMENT) — plus ancien que la dernière compilation : relancez bin/simul"
+    else
+        ligne "Cadran déployé        " "oui ($TAILLE octets, $DATE_DEPLOIEMENT) — à jour de la dernière compilation"
+    fi
+else
+    ligne "Cadran déployé        " "aucun"
+fi

@@ -40,10 +40,10 @@ Ce document décrit la procédure complète pour installer le **Connect IQ SDK 9
 
 ## Prérequis
 
-- Windows 10 ou 11 avec **WSL 2** activé
-- Une distribution Ubuntu installée dans WSL (22.04 ou 24.04)
-- Accès administrateur (`sudo`) sur Ubuntu
-- Un compte développeur Garmin (créé sur https://developer.garmin.com/)
+- Windows 10 ou 11 avec **WSL 2** activé ;
+- Une distribution Ubuntu installée dans WSL (22.04 ou 24.04) ;
+- Accès administrateur (`sudo`) sur Ubuntu ;
+- Un compte développeur Garmin (créé sur https://developer.garmin.com/).
 
 ---
 
@@ -76,9 +76,9 @@ sudo do-release-upgrade
 ```
 
 Pendant le processus :
-- Répondez **`y`** pour confirmer le démarrage
-- Acceptez les valeurs par défaut pour les fichiers de configuration (Entrée)
-- À la fin, acceptez le redémarrage (`sudo reboot` ou rouvrez votre terminal WSL)
+- Répondez **`y`** pour confirmer le démarrage ;
+- Acceptez les valeurs par défaut pour les fichiers de configuration (Entrée) ;
+- À la fin, acceptez le redémarrage (`sudo reboot` ou rouvrez votre terminal WSL).
 
 ### Vérifier la nouvelle version
 
@@ -125,11 +125,11 @@ Le SDK Manager est une application **Java graphique**. Dans WSL, il a besoin d'u
    https://sourceforge.net/projects/vcxsrv/
 
 2. Lancez **XLaunch** depuis le menu Démarrer :
-   - Sélectionnez **Multiple windows**
-   - Cochez **Start no client**
-   - **Décochez** "Native opengl"
-   - **Cochez** "Disable access control" (indispensable)
-   - Cliquez sur **Finish**
+   - Sélectionnez **Multiple windows** ;
+   - Cochez **Start no client** ;
+   - **Décochez** "Native opengl" ;
+   - **Cochez** "Disable access control" (indispensable) ;
+   - Cliquez sur **Finish**.
 
 Une icône VcXsrv apparaît dans la barre des tâches Windows.
 
@@ -227,12 +227,12 @@ monkeysc --version
 2. `Ctrl + Shift + X` → recherchez **"Monkey C"** (éditeur : **Garmin**)
 3. Cliquez sur **Installer**, puis redémarrez VS Code
 4. `Ctrl + Shift + P` → tapez **"Verify Installation"** → sélectionnez **Monkey C: Verify Installation**
-   - Cette commande crée votre clé de développeur si nécessaire et confirme que le SDK est détecté
+   - Cette commande crée votre clé de développeur si nécessaire et confirme que le SDK est détecté.
 
 ### Configuration recommandée dans VS Code
 
-- `File > Preferences > Settings > Monkey C`
-- Définissez **Monkey C: Developer Key Path** si vous avez une clé personnalisée
+- `File > Preferences > Settings > Monkey C` ;
+- Définissez **Monkey C: Developer Key Path** si vous avez une clé personnalisée.
 
 ### Format de la clé développeur : DER, pas PEM
 
@@ -383,4 +383,4 @@ mon-cadran-fenix9/
 
 ---
 
-*Document générée pour le projet Garmin Cadran Montre — fēnix 9 (51 mm)*
+*Document généré pour le projet Garmin Cadran Montre — fēnix 9 (51 mm)*

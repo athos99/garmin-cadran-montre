@@ -1,0 +1,130 @@
+#!/bin/bash
+# Lance le simulateur Connect IQ et y déploie le cadran « mamontre ».
+#
+# Utilisation : bin/simul
+# Le script rend la main immédiatement ; la fenêtre du simulateur
+# reste ouverte sur le bureau. Les journaux sont dans ~/.cache/garmin-cadran-montre/.
+set -euo pipefail
+
+# Racine du projet = répertoire parent de celui du script (bin/)
+RACINE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PROJET="$RACINE/mamontre"
+PRG="$PROJET/bin/mamontre.prg"
+
+CACHE="$HOME/.cache/garmin-cadran-montre"
+LOG_SIMU="$CACHE/simulateur.log"
+LOG_DEPLOIEMENT="$CACHE/deploiement.log"
+mkdir -p "$CACHE"
+
+# --- Détection du SDK Connect IQ actif ---
+CFG_SDK="$HOME/.Garmin/ConnectIQ/current-sdk.cfg"
+if [[ ! -f "$CFG_SDK" ]]; then
+    echo "ERREUR : SDK Connect IQ introuvable ($CFG_SDK)." >&2
+    echo "         Relancez le SDK Manager pour terminer l'installation." >&2
+    exit 1
+fi
+SDK="$(tr -d '\n' < "$CFG_SDK")"
+
+# --- Affichage graphique sous WSL : WSLg d'abord, repli sur VcXsrv ---
+if [[ -z "${DISPLAY:-}" ]]; then
+    if [[ -S /tmp/.X11-unix/X0 ]]; then
+        export DISPLAY=:0                                                # WSLg (Windows 11)
+    else
+        export DISPLAY="$(ip route | awk '/default/ {print $3; exit}'):0" # VcXsrv (Windows 10)
+    fi
+fi
+
+# --- Compilation préalable si le programme est absent ---
+if [[ ! -f "$PRG" ]]; then
+    echo "bin/mamontre.prg absent : compilation préalable…"
+    "$RACINE/bin/build"
+fi
+
+# --- Appareil cible déclaré dans le manifeste ---
+APPAREIL="$(grep -oP '<iq:product id="\K[^"]+' "$PROJET/manifest.xml" | head -n1 || true)"
+if [[ -z "$APPAREIL" ]]; then
+    echo "ERREUR : aucun appareil déclaré dans mamontre/manifest.xml." >&2
+    exit 1
+fi
+
+# Le simulateur est « prêt » dès qu'il écoute sur le port 1234.
+simulateur_pret() {
+    (exec 3<>"/dev/tcp/127.0.0.1/1234") 2>/dev/null
+}
+
+# Attend que le port 1234 réponde, au maximum $1 secondes. Renvoie 0 si prêt.
+attendre_simulateur() {
+    echo -n "Attente du simulateur"
+    for _ in $(seq 1 "$1"); do
+        if simulateur_pret; then
+            echo " : prêt."
+            return 0
+        fi
+        echo -n "."
+        sleep 1
+    done
+    echo
+    return 1
+}
+
+# Filet de sécurité : un arrêt anormal peut laisser le port 1234 en
+# TIME_WAIT côté serveur (~60 s). Le simulateur ne parvient alors pas à
+# se lier (bind) à ce port et reste bloqué indéfiniment. On attend donc
+# que le port se libère avant de démarrer. Le filtre « sport = :1234 »
+# ne retient que les sockets dont le port local est 1234 (les TIME_WAIT
+# clients, sur des ports éphémères, sont sans impact).
+port_en_timewait() {
+    [[ -n "$(ss -Htan state time-wait sport = :1234 2>/dev/null)" ]]
+}
+
+# --- Démarrage du simulateur s'il n'est pas déjà lancé ---
+if ! pgrep -x simulator > /dev/null; then
+    if port_en_timewait; then
+        echo "Port 1234 encore en TIME_WAIT (arrêt précédent) : attente de libération…"
+        for _ in $(seq 1 65); do
+            port_en_timewait || break
+            sleep 1
+        done
+    fi
+    echo "Démarrage du simulateur (journal : $LOG_SIMU)…"
+    # Le démarrage peut être intermittent sous WSL : le processus tourne
+    # mais le port 1234 ne s'ouvre jamais. On réessaie jusqu'à 3 fois.
+    for essai in 1 2 3; do
+        setsid "$SDK/bin/connectiq" > "$LOG_SIMU" 2>&1 < /dev/null &
+        if attendre_simulateur 20; then
+            break
+        fi
+        if [[ $essai -lt 3 ]]; then
+            echo "Démarrage lent (essai $essai/3) : instance arrêtée, nouvel essai…"
+            pkill -x simulator 2>/dev/null || true
+            # Attend la mort complète de l'instance avant de relancer.
+            for _ in $(seq 1 10); do
+                pgrep -x simulator > /dev/null || break
+                sleep 1
+            done
+            sleep 2
+        fi
+    done
+fi
+
+# --- Déploiement du cadran ---
+if ! simulateur_pret; then
+    echo "ERREUR : le simulateur ne répond pas (port 1234)." >&2
+    echo "         L'instance défectueuse est arrêtée pour repartir proprement." >&2
+    echo "         Consultez le journal : $LOG_SIMU" >&2
+    pkill -x simulator 2>/dev/null || true
+    exit 1
+fi
+
+echo "Déploiement de mamontre.prg sur $APPAREIL (journal : $LOG_DEPLOIEMENT)…"
+setsid "$SDK/bin/monkeydo" "$PRG" "$APPAREIL" > "$LOG_DEPLOIEMENT" 2>&1 < /dev/null &
+
+# Détection d'un échec immédiat du déploiement.
+sleep 3
+if grep -q "Unable to connect" "$LOG_DEPLOIEMENT" 2>/dev/null; then
+    echo "ERREUR : échec du déploiement. Journal :" >&2
+    cat "$LOG_DEPLOIEMENT" >&2
+    exit 1
+fi
+
+echo "OK : le cadran tourne dans le simulateur."

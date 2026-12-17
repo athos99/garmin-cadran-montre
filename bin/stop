@@ -1,0 +1,50 @@
+#!/bin/bash
+# Arrête le simulateur Connect IQ et les déploiements associés (monkeydo).
+#
+# L'ordre de termination est important : on tue d'abord monkeydo et les
+# auxiliaires shell (côté client), puis le simulateur. Si le simulateur
+# mourait le premier, ses sockets de connexion passeraient en TIME_WAIT
+# côté serveur (port local 1234) et empêcheraient le prochain démarrage
+# de se lier (bind) à ce port pendant ~60 secondes.
+#
+# Utilisation : bin/stop
+set -euo pipefail
+
+arret_requis=0
+
+# --- Nettoyage des déploiements (monkeydo) en premier ---
+if pgrep -f "monkeybrains.jar.*MonkeyDoDeux" > /dev/null; then
+    pkill -f "monkeybrains.jar.*MonkeyDoDeux" || true
+    echo "Déploiements arrêtés (monkeydo)."
+    arret_requis=1
+fi
+
+# --- Nettoyage des auxiliaires de communication du simulateur ---
+if pgrep -f "bin/shell --transport=tcp" > /dev/null; then
+    pkill -f "bin/shell --transport=tcp" || true
+    echo "Auxiliaires de communication arrêtés."
+    arret_requis=1
+fi
+
+# Laisse le temps aux connexions de se refermer côté client avant
+# d'arrêter le simulateur (évite un TIME_WAIT côté serveur, port 1234).
+sleep 2
+
+# --- Arrêt du simulateur ---
+if pgrep -x simulator > /dev/null; then
+    pkill -x simulator || true
+    echo "Simulateur arrêté."
+    arret_requis=1
+    # Vérification de sécurité : plus aucun socket en TIME_WAIT côté
+    # serveur (port local 1234) ne doit traîner ; les TIME_WAIT clients
+    # (ports éphémères) sont sans impact pour le prochain bind.
+    sleep 1
+    if [[ -n "$(ss -Htan state time-wait sport = :1234 2>/dev/null)" ]]; then
+        echo "Attention : le port 1234 reste en TIME_WAIT ~60 s ;"
+        echo "            bin/simul attendra qu'il se libère avant de redémarrer."
+    fi
+fi
+
+if [[ $arret_requis -eq 0 ]]; then
+    echo "Le simulateur n'est pas en cours d'exécution."
+fi

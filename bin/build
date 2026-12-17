@@ -1,0 +1,34 @@
+#!/bin/bash
+# Compile le cadran « mamontre » avec le SDK Connect IQ.
+#
+# Utilisation : bin/build
+# Résultat    : mamontre/bin/mamontre.prg (signé avec la clé développeur)
+set -euo pipefail
+
+# Racine du projet = répertoire parent de celui du script (bin/)
+RACINE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PROJET="$RACINE/mamontre"
+
+# --- Détection du SDK Connect IQ actif ---
+CFG_SDK="$HOME/.Garmin/ConnectIQ/current-sdk.cfg"
+if [[ ! -f "$CFG_SDK" ]]; then
+    echo "ERREUR : SDK Connect IQ introuvable ($CFG_SDK)." >&2
+    echo "         Relancez le SDK Manager pour terminer l'installation." >&2
+    exit 1
+fi
+SDK="$(tr -d '\n' < "$CFG_SDK")"
+export PATH="$PATH:$SDK/bin"
+
+# --- Clé développeur (format DER attendu par monkeyc, pas le PEM) ---
+CLE="$HOME/Garmin/keys/developer_key.der"
+if [[ ! -f "$CLE" ]]; then
+    echo "ERREUR : clé développeur introuvable ($CLE)." >&2
+    echo "         Exécutez « Monkey C: Verify Installation » dans VS Code pour la générer." >&2
+    exit 1
+fi
+
+# --- Compilation ---
+cd "$PROJET"
+echo "Compilation de mamontre (SDK : $(basename "$SDK"))…"
+monkeyc -f monkey.jungle -o bin/mamontre.prg -y "$CLE" -w
+echo "OK : $PROJET/bin/mamontre.prg généré."

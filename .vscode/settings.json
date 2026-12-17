@@ -1,0 +1,6 @@
+{
+    // Le compilateur monkeyc attend la clé au format binaire DER (PKCS#8),
+    // pas le PEM. Le fichier .pem provoque l'erreur
+    // « Unable to load private key: java.security.InvalidKeyException: invalid key format »
+    "monkeyC.developerKeyPath": "/home/user/Garmin/keys/developer_key.der"
+}
