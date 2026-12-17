@@ -6,133 +6,1392 @@ import Toybox.Lang;
 import Toybox.System;
 [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
 import Toybox.WatchUi;
-[ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 6; @symbol_classdef = [mamontreView,6,6,18]; @symbol_extends<0> = [WatchUi,6,27,34]; @symbol_extends<1> = [WatchFace,6,35,44]; ]
+[ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 9; @position = 6; @symbol_constdef = [SEGMENTS,9,6,14]; ]
+const SEGMENTS;
+[ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 22; @symbol_classdef = [mamontreView,22,6,18]; @symbol_extends<0> = [WatchUi,22,27,34]; @symbol_extends<1> = [WatchFace,22,35,44]; ]
 class mamontreView extends WatchUi.WatchFace {
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 6; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 22; ]
     <init> {
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 6; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 22; ]
     static
     <init> {
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 24; @symbol_functiondef = [initialize,24,13,23]; ]
     function initialize() as Void {
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_8_26_10_4_start:
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 9 8 ]
-        symbol [ WatchFace %tmp.2 9 8 17 ];
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_26_26_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 25 8 ]
+        symbol [ WatchFace %tmp.2 25 8 17 ];
         %tmp.2 = getv ? :WatchFace;
-        symbol [ initialize %tmp.3 9 18 28 ];
+        symbol [ initialize %tmp.3 25 18 28 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_8_26_10_4_stop:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_26_26_4_stop:
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 13; @symbol_functiondef = [onLayout,13,13,21]; @symbol_param<0> = [dc,13,22,24]; @symbol_param<0>_type<0> = [Dc,13,28,30]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 29; @symbol_functiondef = [onLayout,29,13,21]; @symbol_param<0> = [dc,29,22,24]; @symbol_param<0>_type<0> = [Dc,29,28,30]; ]
     function onLayout(dc as Dc) as Void {
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_13_40_15_4_start:
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 14 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_29_40_31_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 30 8 ]
         %tmp.1 = self;
-        symbol [ setLayout %tmp.2 14 8 17 ];
+        symbol [ setLayout %tmp.2 30 8 17 ];
         %tmp.2 = getv function %tmp.1 :setLayout;
-        symbol [ Rez %tmp.4 14 18 21 ];
+        symbol [ Rez %tmp.4 30 18 21 ];
         %tmp.4 = getv ? :Rez;
-        symbol [ Layouts %tmp.5 14 22 29 ];
+        symbol [ Layouts %tmp.5 30 22 29 ];
         %tmp.5 = getv %tmp.4 :Layouts;
-        symbol [ WatchFace %tmp.6 14 30 39 ];
+        symbol [ WatchFace %tmp.6 30 30 39 ];
         %tmp.6 = getv function %tmp.5 :WatchFace;
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 14 40 42 ];
+        symbol [ dc %tmp.7 30 40 42 ];
         %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
         invoke %tmp.1 %tmp.2(%tmp.8);
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_13_40_15_4_stop:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_29_40_31_4_stop:
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 20; @symbol_functiondef = [onShow,20,13,19]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 36; @symbol_functiondef = [onShow,36,13,19]; ]
     function onShow() as Void {
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 24; @symbol_functiondef = [onUpdate,24,13,21]; @symbol_param<0> = [dc,24,22,24]; @symbol_param<0>_type<0> = [Dc,24,28,30]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 41; @symbol_functiondef = [onUpdate,41,13,21]; @symbol_param<0> = [dc,41,22,24]; @symbol_param<0>_type<0> = [Dc,41,28,30]; ]
     function onUpdate(dc as Dc) as Void {
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_start:
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 26 8 ]
-        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_stop" ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 42 8 ]
+        symbol [ View %tmp.2 42 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ onUpdate %tmp.3 42 13 21 ];
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 42 22 24 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 44 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
         %clockTime.1 = local;
-        symbol [ clockTime %clockTime.1 26 12 21 ];
-        symbol [ System %tmp.1 26 24 30 ];
-        %tmp.1 = getm $.Toybox.System;
-        symbol [ getClockTime %tmp.2 26 31 43 ];
-        %tmp.2 = getv function %tmp.1 :getClockTime;
-        %tmp.3 = invoke %tmp.1 %tmp.2();
-        lputv %clockTime.1 %tmp.3;
-        symbol [ clockTime %clockTime.1 26 12 21 ];
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 27 8 ]
-        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_stop" ]
-        %timeString.2 = local;
-        symbol [ timeString %timeString.2 27 12 22 ];
-        symbol [ Lang %tmp.4 27 25 29 ];
-        %tmp.4 = getm $.Toybox.Lang;
-        symbol [ format %tmp.5 27 30 36 ];
-        %tmp.5 = getv function %tmp.4 :format;
-        %tmp.6 = "$1$:$2$";
-        %tmp.7 = newa 2;
-        %tmp.8 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.8 27 49 58 ];
-        symbol [ hour %tmp.9 27 59 63 ];
-        %tmp.9 = getv %tmp.8 :hour;
-        %tmp.10 = dup %tmp.7;
-        %tmp.11 = aputv %tmp.10 0 %tmp.9;
-        %tmp.12 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.12 27 65 74 ];
-        symbol [ min %tmp.13 27 75 78 ];
-        %tmp.13 = getv %tmp.12 :min;
-        symbol [ format %tmp.14 27 79 85 ];
-        %tmp.14 = getv function %tmp.13 :format;
-        %tmp.15 = "%02d";
-        %tmp.16 = invoke %tmp.13 %tmp.14(%tmp.15);
-        %tmp.17 = dup %tmp.11;
-        %tmp.18 = aputv %tmp.17 1 %tmp.16;
-        %tmp.19 = invoke %tmp.4 %tmp.5(%tmp.6, %tmp.18);
-        lputv %timeString.2 %tmp.19;
-        symbol [ timeString %timeString.2 27 12 22 ];
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 28 8 ]
-        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_stop" ]
-        %view.3 = local;
-        symbol [ view %view.3 28 12 16 ];
-        symbol [ View %tmp.21 28 19 23 ];
-        %tmp.21 = getv ? :View;
-        symbol [ findDrawableById %tmp.22 28 24 40 ];
-        %tmp.22 = getv function %tmp.21 :findDrawableById;
-        %tmp.23 = "TimeLabel";
-        %tmp.24 = invoke %tmp.21 %tmp.22(%tmp.23);
-        %tmp.25 = as %tmp.24 Text;
-        symbol [ Text %tmp.25 28 57 61 ];
-        lputv %view.3 %tmp.25;
-        symbol [ view %view.3 28 12 16 ];
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 29 8 ]
-        %tmp.26 = lgetv %view.3;
-        symbol [ view %tmp.26 29 8 12 ];
-        symbol [ setText %tmp.27 29 13 20 ];
-        %tmp.27 = getv function %tmp.26 :setText;
-        %tmp.28 = lgetv %timeString.2;
-        symbol [ timeString %tmp.28 29 21 31 ];
-        invoke %tmp.26 %tmp.27(%tmp.28);
-[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 32 8 ]
-        symbol [ View %tmp.30 32 8 12 ];
-        %tmp.30 = getv ? :View;
-        symbol [ onUpdate %tmp.31 32 13 21 ];
-        %tmp.31 = getv function %tmp.30 :onUpdate;
-        %tmp.32 = lgetv %dc;
-        symbol [ dc %tmp.32 32 22 24 ];
-        invoke %tmp.30 %tmp.31(%tmp.32);
-_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_24_40_33_4_stop:
+        symbol [ clockTime %clockTime.1 44 12 21 ];
+        symbol [ System %tmp.5 44 24 30 ];
+        %tmp.5 = getm $.Toybox.System;
+        symbol [ getClockTime %tmp.6 44 31 43 ];
+        %tmp.6 = getv function %tmp.5 :getClockTime;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %clockTime.1 %tmp.7;
+        symbol [ clockTime %clockTime.1 44 12 21 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 45 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %chiffres.2 = local;
+        symbol [ chiffres %chiffres.2 45 12 20 ];
+        %tmp.8 = newa 4;
+        %tmp.9 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.9 46 13 22 ];
+        symbol [ hour %tmp.10 46 23 27 ];
+        %tmp.10 = getv %tmp.9 :hour;
+        %tmp.11 = 10;
+        %tmp.12 = div %tmp.10 %tmp.11;
+        symbol [ toNumber %tmp.13 46 34 42 ];
+        %tmp.13 = getv function %tmp.12 :toNumber;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        %tmp.15 = dup %tmp.8;
+        %tmp.16 = aputv %tmp.15 0 %tmp.14;
+        %tmp.17 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.17 46 46 55 ];
+        symbol [ hour %tmp.18 46 56 60 ];
+        %tmp.18 = getv %tmp.17 :hour;
+        %tmp.19 = 10;
+        %tmp.20 = mod %tmp.18 %tmp.19;
+        %tmp.21 = dup %tmp.16;
+        %tmp.22 = aputv %tmp.21 1 %tmp.20;
+        %tmp.23 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.23 47 13 22 ];
+        symbol [ min %tmp.24 47 23 26 ];
+        %tmp.24 = getv %tmp.23 :min;
+        %tmp.25 = 10;
+        %tmp.26 = div %tmp.24 %tmp.25;
+        symbol [ toNumber %tmp.27 47 33 41 ];
+        %tmp.27 = getv function %tmp.26 :toNumber;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = dup %tmp.22;
+        %tmp.30 = aputv %tmp.29 2 %tmp.28;
+        %tmp.31 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.31 47 45 54 ];
+        symbol [ min %tmp.32 47 55 58 ];
+        %tmp.32 = getv %tmp.31 :min;
+        %tmp.33 = 10;
+        %tmp.34 = mod %tmp.32 %tmp.33;
+        %tmp.35 = dup %tmp.30;
+        %tmp.36 = aputv %tmp.35 3 %tmp.34;
+        lputv %chiffres.2 %tmp.36;
+        symbol [ chiffres %chiffres.2 45 12 20 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 51 8 ]
+        %tmp.37 = lgetv %dc;
+        symbol [ dc %tmp.37 51 8 10 ];
+        symbol [ setColor %tmp.38 51 11 19 ];
+        %tmp.38 = getv function %tmp.37 :setColor;
+        symbol [ Graphics %tmp.39 51 20 28 ];
+        %tmp.39 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.40 51 29 40 ];
+        %tmp.40 = getv %tmp.39 :COLOR_BLACK;
+        symbol [ Graphics %tmp.41 51 42 50 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.42 51 51 62 ];
+        %tmp.42 = getv %tmp.41 :COLOR_BLACK;
+        invoke %tmp.37 %tmp.38(%tmp.40, %tmp.42);
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 52 8 ]
+        %tmp.43 = lgetv %dc;
+        symbol [ dc %tmp.43 52 8 10 ];
+        symbol [ clear %tmp.44 52 11 16 ];
+        %tmp.44 = getv function %tmp.43 :clear;
+        invoke %tmp.43 %tmp.44();
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 53 8 ]
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 53 8 10 ];
+        symbol [ setColor %tmp.46 53 11 19 ];
+        %tmp.46 = getv function %tmp.45 :setColor;
+        symbol [ Graphics %tmp.47 53 20 28 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.48 53 29 38 ];
+        %tmp.48 = getv %tmp.47 :COLOR_RED;
+        symbol [ Graphics %tmp.49 53 40 48 ];
+        %tmp.49 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.50 53 49 66 ];
+        %tmp.50 = getv %tmp.49 :COLOR_TRANSPARENT;
+        invoke %tmp.45 %tmp.46(%tmp.48, %tmp.50);
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 58 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %largeur.3 = local;
+        symbol [ largeur %largeur.3 58 12 19 ];
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 58 22 24 ];
+        symbol [ getWidth %tmp.52 58 25 33 ];
+        %tmp.52 = getv function %tmp.51 :getWidth;
+        %tmp.53 = invoke %tmp.51 %tmp.52();
+        lputv %largeur.3 %tmp.53;
+        symbol [ largeur %largeur.3 58 12 19 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 59 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %hauteur.4 = local;
+        symbol [ hauteur %hauteur.4 59 12 19 ];
+        %tmp.54 = lgetv %dc;
+        symbol [ dc %tmp.54 59 22 24 ];
+        symbol [ getHeight %tmp.55 59 25 34 ];
+        %tmp.55 = getv function %tmp.54 :getHeight;
+        %tmp.56 = invoke %tmp.54 %tmp.55();
+        lputv %hauteur.4 %tmp.56;
+        symbol [ hauteur %hauteur.4 59 12 19 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 60 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %ep.5 = local;
+        symbol [ ep %ep.5 60 12 14 ];
+        %tmp.57 = lgetv %hauteur.4;
+        symbol [ hauteur %tmp.57 60 17 24 ];
+        %tmp.58 = 0.045;
+        %tmp.59 = mul %tmp.57 %tmp.58;
+        lputv %ep.5 %tmp.59;
+        symbol [ ep %ep.5 60 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 61 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %lw.6 = local;
+        symbol [ lw %lw.6 61 12 14 ];
+        %tmp.60 = lgetv %largeur.3;
+        symbol [ largeur %tmp.60 61 17 24 ];
+        %tmp.61 = 0.163;
+        %tmp.62 = mul %tmp.60 %tmp.61;
+        lputv %lw.6 %tmp.62;
+        symbol [ lw %lw.6 61 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 62 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %lh.7 = local;
+        symbol [ lh %lh.7 62 12 14 ];
+        %tmp.63 = lgetv %lw.6;
+        symbol [ lw %tmp.63 62 17 19 ];
+        %tmp.64 = 0.55;
+        %tmp.65 = div %tmp.63 %tmp.64;
+        lputv %lh.7 %tmp.65;
+        symbol [ lh %lh.7 62 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 63 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %esp.8 = local;
+        symbol [ esp %esp.8 63 12 15 ];
+        %tmp.66 = lgetv %ep.5;
+        symbol [ ep %tmp.66 63 18 20 ];
+        lputv %esp.8 %tmp.66;
+        symbol [ esp %esp.8 63 12 15 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 64 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %total.9 = local;
+        symbol [ total %total.9 64 12 17 ];
+        %tmp.67 = 4;
+        %tmp.68 = lgetv %lw.6;
+        symbol [ lw %tmp.68 64 24 26 ];
+        %tmp.69 = mul %tmp.67 %tmp.68;
+        %tmp.70 = 5;
+        %tmp.71 = lgetv %esp.8;
+        symbol [ esp %tmp.71 64 33 36 ];
+        %tmp.72 = mul %tmp.70 %tmp.71;
+        %tmp.73 = add %tmp.69 %tmp.72;
+        lputv %total.9 %tmp.73;
+        symbol [ total %total.9 64 12 17 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 65 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %maxL.10 = local;
+        symbol [ maxL %maxL.10 65 12 16 ];
+        %tmp.74 = lgetv %largeur.3;
+        symbol [ largeur %tmp.74 65 19 26 ];
+        %tmp.75 = 0.92;
+        %tmp.76 = mul %tmp.74 %tmp.75;
+        lputv %maxL.10 %tmp.76;
+        symbol [ maxL %maxL.10 65 12 16 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 66 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_8_69_8_if_stmt:
+        %tmp.77 = lgetv %total.9;
+        symbol [ total %tmp.77 66 12 17 ];
+        %tmp.78 = lgetv %maxL.10;
+        symbol [ maxL %tmp.78 66 20 24 ];
+        %tmp.79 = gt %tmp.77 %tmp.78;
+        bf %tmp.79 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_8_69_8_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_8_69_8_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_26_69_8_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 67 12 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_26_69_8_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_26_69_8_stop" ]
+        %k.11 = local;
+        symbol [ k %k.11 67 16 17 ];
+        %tmp.80 = lgetv %maxL.10;
+        symbol [ maxL %tmp.80 67 20 24 ];
+        %tmp.81 = lgetv %total.9;
+        symbol [ total %tmp.81 67 27 32 ];
+        %tmp.82 = div %tmp.80 %tmp.81;
+        lputv %k.11 %tmp.82;
+        symbol [ k %k.11 67 16 17 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 68 12 ]
+        %tmp.83 = lgetv %ep.5;
+        symbol [ ep %tmp.83 68 12 14 ];
+        %tmp.84 = lgetv %k.11;
+        symbol [ k %tmp.84 68 18 19 ];
+        %tmp.85 = mul %tmp.83 %tmp.84;
+        lputv %ep.5 %tmp.85;
+        symbol [ ep %ep.5 68 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 68 21 ]
+        %tmp.86 = lgetv %lw.6;
+        symbol [ lw %tmp.86 68 21 23 ];
+        %tmp.87 = lgetv %k.11;
+        symbol [ k %tmp.87 68 27 28 ];
+        %tmp.88 = mul %tmp.86 %tmp.87;
+        lputv %lw.6 %tmp.88;
+        symbol [ lw %lw.6 68 21 23 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 68 30 ]
+        %tmp.89 = lgetv %lh.7;
+        symbol [ lh %tmp.89 68 30 32 ];
+        %tmp.90 = lgetv %k.11;
+        symbol [ k %tmp.90 68 36 37 ];
+        %tmp.91 = mul %tmp.89 %tmp.90;
+        lputv %lh.7 %tmp.91;
+        symbol [ lh %lh.7 68 30 32 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 68 39 ]
+        %tmp.92 = lgetv %esp.8;
+        symbol [ esp %tmp.92 68 39 42 ];
+        %tmp.93 = lgetv %k.11;
+        symbol [ k %tmp.93 68 46 47 ];
+        %tmp.94 = mul %tmp.92 %tmp.93;
+        lputv %esp.8 %tmp.94;
+        symbol [ esp %esp.8 68 39 42 ];
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_26_69_8_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_8_69_8_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_66_8_69_8_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 70 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %x.12 = local;
+        symbol [ x %x.12 70 12 13 ];
+        %tmp.95 = lgetv %largeur.3;
+        symbol [ largeur %tmp.95 70 17 24 ];
+        %tmp.96 = lgetv %total.9;
+        symbol [ total %tmp.96 70 27 32 ];
+        %tmp.97 = sub %tmp.95 %tmp.96;
+        %tmp.98 = 2;
+        %tmp.99 = div %tmp.97 %tmp.98;
+        lputv %x.12 %tmp.99;
+        symbol [ x %x.12 70 12 13 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 71 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop" ]
+        %y.13 = local;
+        symbol [ y %y.13 71 12 13 ];
+        %tmp.100 = lgetv %hauteur.4;
+        symbol [ hauteur %tmp.100 71 17 24 ];
+        %tmp.101 = lgetv %lh.7;
+        symbol [ lh %tmp.101 71 27 29 ];
+        %tmp.102 = sub %tmp.100 %tmp.101;
+        %tmp.103 = 2;
+        %tmp.104 = div %tmp.102 %tmp.103;
+        lputv %y.13 %tmp.104;
+        symbol [ y %y.13 71 12 13 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 73 8 ]
+        for @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_test @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_incr @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_init:
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_begin" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_end" ]
+        %i.14 = local;
+        symbol [ i %i.14 73 17 18 ];
+        %tmp.105 = 0;
+        lputv %i.14 %tmp.105;
+        symbol [ i %i.14 73 17 18 ];
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_test:
+        %tmp.106 = lgetv %i.14;
+        symbol [ i %tmp.106 73 24 25 ];
+        %tmp.107 = 4;
+        %tmp.108 = lt %tmp.106 %tmp.107;
+        bf %tmp.108 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_begin:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_36_84_8_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 74 12 ]
+        %tmp.109 = self;
+        symbol [ _dessinerChiffre %tmp.110 74 12 28 ];
+        %tmp.110 = getv function %tmp.109 :_dessinerChiffre;
+        %tmp.111 = lgetv %dc;
+        symbol [ dc %tmp.111 74 29 31 ];
+        %tmp.112 = lgetv %x.12;
+        symbol [ x %tmp.112 74 33 34 ];
+        %tmp.113 = lgetv %y.13;
+        symbol [ y %tmp.113 74 36 37 ];
+        %tmp.114 = lgetv %lw.6;
+        symbol [ lw %tmp.114 74 39 41 ];
+        %tmp.115 = lgetv %lh.7;
+        symbol [ lh %tmp.115 74 43 45 ];
+        %tmp.116 = lgetv %ep.5;
+        symbol [ ep %tmp.116 74 47 49 ];
+        %tmp.117 = lgetv %chiffres.2;
+        symbol [ chiffres %tmp.117 74 51 59 ];
+        %tmp.118 = lgetv %i.14;
+        symbol [ i %tmp.118 74 60 61 ];
+        %tmp.119 = agetv %tmp.117 %tmp.118;
+        invoke %tmp.109 %tmp.110(%tmp.111, %tmp.112, %tmp.113, %tmp.114, %tmp.115, %tmp.116, %tmp.119);
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 75 12 ]
+        %tmp.120 = lgetv %x.12;
+        symbol [ x %tmp.120 75 12 13 ];
+        %tmp.121 = lgetv %lw.6;
+        symbol [ lw %tmp.121 75 17 19 ];
+        %tmp.122 = lgetv %esp.8;
+        symbol [ esp %tmp.122 75 22 25 ];
+        %tmp.123 = add %tmp.121 %tmp.122;
+        %tmp.124 = add %tmp.120 %tmp.123;
+        lputv %x.12 %tmp.124;
+        symbol [ x %x.12 75 12 13 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 76 12 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_12_83_12_if_stmt:
+        %tmp.125 = lgetv %i.14;
+        symbol [ i %tmp.125 76 16 17 ];
+        %tmp.126 = 1;
+        %tmp.127 = eq %tmp.125 %tmp.126;
+        bf %tmp.127 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_12_83_12_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_12_83_12_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_24_83_12_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 79 16 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_16_81_16_if_stmt:
+        %tmp.128 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.128 79 20 29 ];
+        symbol [ sec %tmp.129 79 30 33 ];
+        %tmp.129 = getv %tmp.128 :sec;
+        %tmp.130 = 2;
+        %tmp.131 = mod %tmp.129 %tmp.130;
+        %tmp.132 = 0;
+        %tmp.133 = eq %tmp.131 %tmp.132;
+        bf %tmp.133 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_16_81_16_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_16_81_16_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_44_81_16_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 80 20 ]
+        %tmp.134 = self;
+        symbol [ _dessinerPoints %tmp.135 80 20 35 ];
+        %tmp.135 = getv function %tmp.134 :_dessinerPoints;
+        %tmp.136 = lgetv %dc;
+        symbol [ dc %tmp.136 80 36 38 ];
+        %tmp.137 = lgetv %x.12;
+        symbol [ x %tmp.137 80 40 41 ];
+        %tmp.138 = lgetv %esp.8;
+        symbol [ esp %tmp.138 80 44 47 ];
+        %tmp.139 = 2;
+        %tmp.140 = div %tmp.138 %tmp.139;
+        %tmp.141 = add %tmp.137 %tmp.140;
+        %tmp.142 = lgetv %y.13;
+        symbol [ y %tmp.142 80 53 54 ];
+        %tmp.143 = lgetv %lh.7;
+        symbol [ lh %tmp.143 80 56 58 ];
+        %tmp.144 = lgetv %ep.5;
+        symbol [ ep %tmp.144 80 60 62 ];
+        invoke %tmp.134 %tmp.135(%tmp.136, %tmp.141, %tmp.142, %tmp.143, %tmp.144);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_44_81_16_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_16_81_16_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_79_16_81_16_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 82 16 ]
+        %tmp.145 = lgetv %x.12;
+        symbol [ x %tmp.145 82 16 17 ];
+        %tmp.146 = lgetv %esp.8;
+        symbol [ esp %tmp.146 82 21 24 ];
+        %tmp.147 = add %tmp.145 %tmp.146;
+        lputv %x.12 %tmp.147;
+        symbol [ x %x.12 82 16 17 ];
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_24_83_12_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_12_83_12_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_76_12_83_12_if_end:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_36_84_8_stop:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_incr:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 73 ]
+        %tmp.150 = lgetv %i.14;
+        symbol [ i %tmp.150 73 31 32 ];
+        %tmp.151 = add %tmp.150 1;
+        lputv %i.14 %tmp.151;
+        symbol [ i %i.14 73 31 32 ];
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_test;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_73_8_84_8_for_end:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_41_40_85_4_stop:
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 38; @symbol_functiondef = [onHide,38,13,19]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 90; @symbol_functiondef = [onHide,90,13,19]; ]
     function onHide() as Void {
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 42; @symbol_functiondef = [onExitSleep,42,13,24]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 94; @symbol_functiondef = [onExitSleep,94,13,24]; ]
     function onExitSleep() as Void {
     }
-    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 46; @symbol_functiondef = [onEnterSleep,46,13,25]; ]
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 98; @symbol_functiondef = [onEnterSleep,98,13,25]; ]
     function onEnterSleep() as Void {
+    }
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 102; @symbol_functiondef = [_dessinerChiffre,102,21,37]; @symbol_param<0> = [dc,102,38,40]; @symbol_param<0>_type<0> = [Dc,102,44,46]; @symbol_param<1> = [x,102,48,49]; @symbol_param<1>_type<0> = [Lang,102,53,57]; @symbol_param<1>_type<1> = [Numeric,102,58,65]; @symbol_param<2> = [y,102,67,68]; @symbol_param<2>_type<0> = [Lang,102,72,76]; @symbol_param<2>_type<1> = [Numeric,102,77,84]; @symbol_param<3> = [l,102,86,87]; @symbol_param<3>_type<0> = [Lang,102,91,95]; @symbol_param<3>_type<1> = [Numeric,102,96,103]; @symbol_param<4> = [h,102,105,106]; @symbol_param<4>_type<0> = [Lang,102,110,114]; @symbol_param<4>_type<1> = [Numeric,102,115,122]; @symbol_param<5> = [ep,102,124,126]; @symbol_param<5>_type<0> = [Lang,102,130,134]; @symbol_param<5>_type<1> = [Numeric,102,135,142]; @symbol_param<6> = [n,102,144,145]; @symbol_param<6>_type<0> = [Lang,102,149,153]; @symbol_param<6>_type<1> = [Numeric,102,154,161]; ]
+    private
+    function _dessinerChiffre(dc as Dc, x as Lang.Numeric, y as Lang.Numeric, l as Lang.Numeric, h as Lang.Numeric, ep as Lang.Numeric, n as Lang.Numeric) as Void {
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 103 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop" ]
+        %seg.1 = local;
+        symbol [ seg %seg.1 103 12 15 ];
+        symbol [ SEGMENTS %tmp.2 103 18 26 ];
+        %tmp.2 = getv ? :SEGMENTS;
+        %tmp.3 = lgetv %n;
+        symbol [ n %tmp.3 103 27 28 ];
+        %tmp.4 = agetv %tmp.2 %tmp.3;
+        lputv %seg.1 %tmp.4;
+        symbol [ seg %seg.1 103 12 15 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 104 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop" ]
+        %demi.2 = local;
+        symbol [ demi %demi.2 104 12 16 ];
+        %tmp.5 = lgetv %ep;
+        symbol [ ep %tmp.5 104 19 21 ];
+        %tmp.6 = 2;
+        %tmp.7 = div %tmp.5 %tmp.6;
+        lputv %demi.2 %tmp.7;
+        symbol [ demi %demi.2 104 12 16 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 105 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop" ]
+        %ecart.3 = local;
+        symbol [ ecart %ecart.3 105 12 17 ];
+        %tmp.8 = lgetv %ep;
+        symbol [ ep %tmp.8 105 20 22 ];
+        %tmp.9 = 4;
+        %tmp.10 = div %tmp.8 %tmp.9;
+        lputv %ecart.3 %tmp.10;
+        symbol [ ecart %ecart.3 105 12 17 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 106 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop" ]
+        %xcGauche.4 = local;
+        symbol [ xcGauche %xcGauche.4 106 12 20 ];
+        %tmp.11 = lgetv %x;
+        symbol [ x %tmp.11 106 23 24 ];
+        %tmp.12 = lgetv %demi.2;
+        symbol [ demi %tmp.12 106 27 31 ];
+        %tmp.13 = add %tmp.11 %tmp.12;
+        lputv %xcGauche.4 %tmp.13;
+        symbol [ xcGauche %xcGauche.4 106 12 20 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 107 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop" ]
+        %xcDroit.5 = local;
+        symbol [ xcDroit %xcDroit.5 107 12 19 ];
+        %tmp.14 = lgetv %x;
+        symbol [ x %tmp.14 107 22 23 ];
+        %tmp.15 = lgetv %l;
+        symbol [ l %tmp.15 107 26 27 ];
+        %tmp.16 = add %tmp.14 %tmp.15;
+        %tmp.17 = lgetv %demi.2;
+        symbol [ demi %tmp.17 107 30 34 ];
+        %tmp.18 = sub %tmp.16 %tmp.17;
+        lputv %xcDroit.5 %tmp.18;
+        symbol [ xcDroit %xcDroit.5 107 12 19 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 109 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_8_109_91_if_stmt:
+        %tmp.19 = lgetv %seg.1;
+        symbol [ seg %tmp.19 109 12 15 ];
+        %tmp.20 = 0;
+        %tmp.21 = agetv %tmp.19 %tmp.20;
+        %tmp.22 = 1;
+        %tmp.23 = eq %tmp.21 %tmp.22;
+        bf %tmp.23 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_8_109_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_8_109_91_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_25_109_91_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 109 27 ]
+        %tmp.24 = self;
+        symbol [ _segmentHorizontal %tmp.25 109 27 45 ];
+        %tmp.25 = getv function %tmp.24 :_segmentHorizontal;
+        %tmp.26 = lgetv %dc;
+        symbol [ dc %tmp.26 109 46 48 ];
+        %tmp.27 = lgetv %x;
+        symbol [ x %tmp.27 109 50 51 ];
+        %tmp.28 = lgetv %l;
+        symbol [ l %tmp.28 109 54 55 ];
+        %tmp.29 = 2;
+        %tmp.30 = div %tmp.28 %tmp.29;
+        %tmp.31 = add %tmp.27 %tmp.30;
+        %tmp.32 = lgetv %y;
+        symbol [ y %tmp.32 109 61 62 ];
+        %tmp.33 = lgetv %demi.2;
+        symbol [ demi %tmp.33 109 65 69 ];
+        %tmp.34 = add %tmp.32 %tmp.33;
+        %tmp.35 = lgetv %l;
+        symbol [ l %tmp.35 109 71 72 ];
+        %tmp.36 = 2;
+        %tmp.37 = lgetv %ecart.3;
+        symbol [ ecart %tmp.37 109 79 84 ];
+        %tmp.38 = mul %tmp.36 %tmp.37;
+        %tmp.39 = sub %tmp.35 %tmp.38;
+        %tmp.40 = lgetv %ep;
+        symbol [ ep %tmp.40 109 86 88 ];
+        invoke %tmp.24 %tmp.25(%tmp.26, %tmp.31, %tmp.34, %tmp.39, %tmp.40);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_25_109_91_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_8_109_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_109_8_109_91_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 110 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_8_110_91_if_stmt:
+        %tmp.41 = lgetv %seg.1;
+        symbol [ seg %tmp.41 110 12 15 ];
+        %tmp.42 = 1;
+        %tmp.43 = agetv %tmp.41 %tmp.42;
+        %tmp.44 = 1;
+        %tmp.45 = eq %tmp.43 %tmp.44;
+        bf %tmp.45 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_8_110_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_8_110_91_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_25_110_91_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 110 27 ]
+        %tmp.46 = self;
+        symbol [ _segmentVertical %tmp.47 110 27 43 ];
+        %tmp.47 = getv function %tmp.46 :_segmentVertical;
+        %tmp.48 = lgetv %dc;
+        symbol [ dc %tmp.48 110 44 46 ];
+        %tmp.49 = lgetv %xcDroit.5;
+        symbol [ xcDroit %tmp.49 110 48 55 ];
+        %tmp.50 = lgetv %y;
+        symbol [ y %tmp.50 110 57 58 ];
+        %tmp.51 = lgetv %h;
+        symbol [ h %tmp.51 110 61 62 ];
+        %tmp.52 = 0.25;
+        %tmp.53 = mul %tmp.51 %tmp.52;
+        %tmp.54 = add %tmp.50 %tmp.53;
+        %tmp.55 = lgetv %h;
+        symbol [ h %tmp.55 110 71 72 ];
+        %tmp.56 = 2;
+        %tmp.57 = div %tmp.55 %tmp.56;
+        %tmp.58 = lgetv %ecart.3;
+        symbol [ ecart %tmp.58 110 79 84 ];
+        %tmp.59 = sub %tmp.57 %tmp.58;
+        %tmp.60 = lgetv %ep;
+        symbol [ ep %tmp.60 110 86 88 ];
+        invoke %tmp.46 %tmp.47(%tmp.48, %tmp.49, %tmp.54, %tmp.59, %tmp.60);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_25_110_91_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_8_110_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_110_8_110_91_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 111 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_8_111_91_if_stmt:
+        %tmp.61 = lgetv %seg.1;
+        symbol [ seg %tmp.61 111 12 15 ];
+        %tmp.62 = 2;
+        %tmp.63 = agetv %tmp.61 %tmp.62;
+        %tmp.64 = 1;
+        %tmp.65 = eq %tmp.63 %tmp.64;
+        bf %tmp.65 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_8_111_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_8_111_91_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_25_111_91_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 111 27 ]
+        %tmp.66 = self;
+        symbol [ _segmentVertical %tmp.67 111 27 43 ];
+        %tmp.67 = getv function %tmp.66 :_segmentVertical;
+        %tmp.68 = lgetv %dc;
+        symbol [ dc %tmp.68 111 44 46 ];
+        %tmp.69 = lgetv %xcDroit.5;
+        symbol [ xcDroit %tmp.69 111 48 55 ];
+        %tmp.70 = lgetv %y;
+        symbol [ y %tmp.70 111 57 58 ];
+        %tmp.71 = lgetv %h;
+        symbol [ h %tmp.71 111 61 62 ];
+        %tmp.72 = 0.75;
+        %tmp.73 = mul %tmp.71 %tmp.72;
+        %tmp.74 = add %tmp.70 %tmp.73;
+        %tmp.75 = lgetv %h;
+        symbol [ h %tmp.75 111 71 72 ];
+        %tmp.76 = 2;
+        %tmp.77 = div %tmp.75 %tmp.76;
+        %tmp.78 = lgetv %ecart.3;
+        symbol [ ecart %tmp.78 111 79 84 ];
+        %tmp.79 = sub %tmp.77 %tmp.78;
+        %tmp.80 = lgetv %ep;
+        symbol [ ep %tmp.80 111 86 88 ];
+        invoke %tmp.66 %tmp.67(%tmp.68, %tmp.69, %tmp.74, %tmp.79, %tmp.80);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_25_111_91_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_8_111_91_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_111_8_111_91_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 112 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_8_112_95_if_stmt:
+        %tmp.81 = lgetv %seg.1;
+        symbol [ seg %tmp.81 112 12 15 ];
+        %tmp.82 = 3;
+        %tmp.83 = agetv %tmp.81 %tmp.82;
+        %tmp.84 = 1;
+        %tmp.85 = eq %tmp.83 %tmp.84;
+        bf %tmp.85 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_8_112_95_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_8_112_95_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_25_112_95_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 112 27 ]
+        %tmp.86 = self;
+        symbol [ _segmentHorizontal %tmp.87 112 27 45 ];
+        %tmp.87 = getv function %tmp.86 :_segmentHorizontal;
+        %tmp.88 = lgetv %dc;
+        symbol [ dc %tmp.88 112 46 48 ];
+        %tmp.89 = lgetv %x;
+        symbol [ x %tmp.89 112 50 51 ];
+        %tmp.90 = lgetv %l;
+        symbol [ l %tmp.90 112 54 55 ];
+        %tmp.91 = 2;
+        %tmp.92 = div %tmp.90 %tmp.91;
+        %tmp.93 = add %tmp.89 %tmp.92;
+        %tmp.94 = lgetv %y;
+        symbol [ y %tmp.94 112 61 62 ];
+        %tmp.95 = lgetv %h;
+        symbol [ h %tmp.95 112 65 66 ];
+        %tmp.96 = add %tmp.94 %tmp.95;
+        %tmp.97 = lgetv %demi.2;
+        symbol [ demi %tmp.97 112 69 73 ];
+        %tmp.98 = sub %tmp.96 %tmp.97;
+        %tmp.99 = lgetv %l;
+        symbol [ l %tmp.99 112 75 76 ];
+        %tmp.100 = 2;
+        %tmp.101 = lgetv %ecart.3;
+        symbol [ ecart %tmp.101 112 83 88 ];
+        %tmp.102 = mul %tmp.100 %tmp.101;
+        %tmp.103 = sub %tmp.99 %tmp.102;
+        %tmp.104 = lgetv %ep;
+        symbol [ ep %tmp.104 112 90 92 ];
+        invoke %tmp.86 %tmp.87(%tmp.88, %tmp.93, %tmp.98, %tmp.103, %tmp.104);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_25_112_95_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_8_112_95_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_112_8_112_95_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 113 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_8_113_92_if_stmt:
+        %tmp.105 = lgetv %seg.1;
+        symbol [ seg %tmp.105 113 12 15 ];
+        %tmp.106 = 4;
+        %tmp.107 = agetv %tmp.105 %tmp.106;
+        %tmp.108 = 1;
+        %tmp.109 = eq %tmp.107 %tmp.108;
+        bf %tmp.109 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_8_113_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_8_113_92_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_25_113_92_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 113 27 ]
+        %tmp.110 = self;
+        symbol [ _segmentVertical %tmp.111 113 27 43 ];
+        %tmp.111 = getv function %tmp.110 :_segmentVertical;
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 113 44 46 ];
+        %tmp.113 = lgetv %xcGauche.4;
+        symbol [ xcGauche %tmp.113 113 48 56 ];
+        %tmp.114 = lgetv %y;
+        symbol [ y %tmp.114 113 58 59 ];
+        %tmp.115 = lgetv %h;
+        symbol [ h %tmp.115 113 62 63 ];
+        %tmp.116 = 0.75;
+        %tmp.117 = mul %tmp.115 %tmp.116;
+        %tmp.118 = add %tmp.114 %tmp.117;
+        %tmp.119 = lgetv %h;
+        symbol [ h %tmp.119 113 72 73 ];
+        %tmp.120 = 2;
+        %tmp.121 = div %tmp.119 %tmp.120;
+        %tmp.122 = lgetv %ecart.3;
+        symbol [ ecart %tmp.122 113 80 85 ];
+        %tmp.123 = sub %tmp.121 %tmp.122;
+        %tmp.124 = lgetv %ep;
+        symbol [ ep %tmp.124 113 87 89 ];
+        invoke %tmp.110 %tmp.111(%tmp.112, %tmp.113, %tmp.118, %tmp.123, %tmp.124);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_25_113_92_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_8_113_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_113_8_113_92_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 114 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_8_114_92_if_stmt:
+        %tmp.125 = lgetv %seg.1;
+        symbol [ seg %tmp.125 114 12 15 ];
+        %tmp.126 = 5;
+        %tmp.127 = agetv %tmp.125 %tmp.126;
+        %tmp.128 = 1;
+        %tmp.129 = eq %tmp.127 %tmp.128;
+        bf %tmp.129 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_8_114_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_8_114_92_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_25_114_92_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 114 27 ]
+        %tmp.130 = self;
+        symbol [ _segmentVertical %tmp.131 114 27 43 ];
+        %tmp.131 = getv function %tmp.130 :_segmentVertical;
+        %tmp.132 = lgetv %dc;
+        symbol [ dc %tmp.132 114 44 46 ];
+        %tmp.133 = lgetv %xcGauche.4;
+        symbol [ xcGauche %tmp.133 114 48 56 ];
+        %tmp.134 = lgetv %y;
+        symbol [ y %tmp.134 114 58 59 ];
+        %tmp.135 = lgetv %h;
+        symbol [ h %tmp.135 114 62 63 ];
+        %tmp.136 = 0.25;
+        %tmp.137 = mul %tmp.135 %tmp.136;
+        %tmp.138 = add %tmp.134 %tmp.137;
+        %tmp.139 = lgetv %h;
+        symbol [ h %tmp.139 114 72 73 ];
+        %tmp.140 = 2;
+        %tmp.141 = div %tmp.139 %tmp.140;
+        %tmp.142 = lgetv %ecart.3;
+        symbol [ ecart %tmp.142 114 80 85 ];
+        %tmp.143 = sub %tmp.141 %tmp.142;
+        %tmp.144 = lgetv %ep;
+        symbol [ ep %tmp.144 114 87 89 ];
+        invoke %tmp.130 %tmp.131(%tmp.132, %tmp.133, %tmp.138, %tmp.143, %tmp.144);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_25_114_92_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_8_114_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_114_8_114_92_if_end:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 115 8 ]
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_8_115_92_if_stmt:
+        %tmp.145 = lgetv %seg.1;
+        symbol [ seg %tmp.145 115 12 15 ];
+        %tmp.146 = 6;
+        %tmp.147 = agetv %tmp.145 %tmp.146;
+        %tmp.148 = 1;
+        %tmp.149 = eq %tmp.147 %tmp.148;
+        bf %tmp.149 @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_8_115_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_8_115_92_if_true:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_25_115_92_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 115 27 ]
+        %tmp.150 = self;
+        symbol [ _segmentHorizontal %tmp.151 115 27 45 ];
+        %tmp.151 = getv function %tmp.150 :_segmentHorizontal;
+        %tmp.152 = lgetv %dc;
+        symbol [ dc %tmp.152 115 46 48 ];
+        %tmp.153 = lgetv %x;
+        symbol [ x %tmp.153 115 50 51 ];
+        %tmp.154 = lgetv %l;
+        symbol [ l %tmp.154 115 54 55 ];
+        %tmp.155 = 2;
+        %tmp.156 = div %tmp.154 %tmp.155;
+        %tmp.157 = add %tmp.153 %tmp.156;
+        %tmp.158 = lgetv %y;
+        symbol [ y %tmp.158 115 61 62 ];
+        %tmp.159 = lgetv %h;
+        symbol [ h %tmp.159 115 65 66 ];
+        %tmp.160 = 2;
+        %tmp.161 = div %tmp.159 %tmp.160;
+        %tmp.162 = add %tmp.158 %tmp.161;
+        %tmp.163 = lgetv %l;
+        symbol [ l %tmp.163 115 72 73 ];
+        %tmp.164 = 2;
+        %tmp.165 = lgetv %ecart.3;
+        symbol [ ecart %tmp.165 115 80 85 ];
+        %tmp.166 = mul %tmp.164 %tmp.165;
+        %tmp.167 = sub %tmp.163 %tmp.166;
+        %tmp.168 = lgetv %ep;
+        symbol [ ep %tmp.168 115 87 89 ];
+        invoke %tmp.150 %tmp.151(%tmp.152, %tmp.157, %tmp.162, %tmp.167, %tmp.168);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_25_115_92_stop:
+        goto @_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_8_115_92_if_end;
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_115_8_115_92_if_end:
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_102_171_116_4_stop:
+    }
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 120; @symbol_functiondef = [_segmentHorizontal,120,21,39]; @symbol_param<0> = [dc,120,40,42]; @symbol_param<0>_type<0> = [Dc,120,46,48]; @symbol_param<1> = [xc,120,50,52]; @symbol_param<1>_type<0> = [Lang,120,56,60]; @symbol_param<1>_type<1> = [Numeric,120,61,68]; @symbol_param<2> = [yc,120,70,72]; @symbol_param<2>_type<0> = [Lang,120,76,80]; @symbol_param<2>_type<1> = [Numeric,120,81,88]; @symbol_param<3> = [longueur,120,90,98]; @symbol_param<3>_type<0> = [Lang,120,102,106]; @symbol_param<3>_type<1> = [Numeric,120,107,114]; @symbol_param<4> = [ep,120,116,118]; @symbol_param<4>_type<0> = [Lang,120,122,126]; @symbol_param<4>_type<1> = [Numeric,120,127,134]; ]
+    private
+    function _segmentHorizontal(dc as Dc, xc as Lang.Numeric, yc as Lang.Numeric, longueur as Lang.Numeric, ep as Lang.Numeric) as Void {
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 121 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_stop" ]
+        %demi.1 = local;
+        symbol [ demi %demi.1 121 12 16 ];
+        %tmp.1 = lgetv %ep;
+        symbol [ ep %tmp.1 121 19 21 ];
+        %tmp.2 = 2;
+        %tmp.3 = div %tmp.1 %tmp.2;
+        lputv %demi.1 %tmp.3;
+        symbol [ demi %demi.1 121 12 16 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 122 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_stop" ]
+        %x0.2 = local;
+        symbol [ x0 %x0.2 122 12 14 ];
+        %tmp.4 = lgetv %xc;
+        symbol [ xc %tmp.4 122 17 19 ];
+        %tmp.5 = lgetv %longueur;
+        symbol [ longueur %tmp.5 122 22 30 ];
+        %tmp.6 = 2;
+        %tmp.7 = div %tmp.5 %tmp.6;
+        %tmp.8 = sub %tmp.4 %tmp.7;
+        lputv %x0.2 %tmp.8;
+        symbol [ x0 %x0.2 122 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 123 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_stop" ]
+        %x1.3 = local;
+        symbol [ x1 %x1.3 123 12 14 ];
+        %tmp.9 = lgetv %xc;
+        symbol [ xc %tmp.9 123 17 19 ];
+        %tmp.10 = lgetv %longueur;
+        symbol [ longueur %tmp.10 123 22 30 ];
+        %tmp.11 = 2;
+        %tmp.12 = div %tmp.10 %tmp.11;
+        %tmp.13 = add %tmp.9 %tmp.12;
+        lputv %x1.3 %tmp.13;
+        symbol [ x1 %x1.3 123 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 124 8 ]
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 124 8 10 ];
+        symbol [ fillPolygon %tmp.15 124 11 22 ];
+        %tmp.15 = getv function %tmp.14 :fillPolygon;
+        %tmp.16 = newa 6;
+        %tmp.17 = newa 2;
+        %tmp.18 = lgetv %x0.2;
+        symbol [ x0 %tmp.18 125 13 15 ];
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 0 %tmp.18;
+        %tmp.21 = lgetv %yc;
+        symbol [ yc %tmp.21 125 17 19 ];
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 1 %tmp.21;
+        %tmp.24 = dup %tmp.16;
+        %tmp.25 = aputv %tmp.24 0 %tmp.23;
+        %tmp.26 = newa 2;
+        %tmp.27 = lgetv %x0.2;
+        symbol [ x0 %tmp.27 126 13 15 ];
+        %tmp.28 = lgetv %demi.1;
+        symbol [ demi %tmp.28 126 18 22 ];
+        %tmp.29 = add %tmp.27 %tmp.28;
+        %tmp.30 = dup %tmp.26;
+        %tmp.31 = aputv %tmp.30 0 %tmp.29;
+        %tmp.32 = lgetv %yc;
+        symbol [ yc %tmp.32 126 24 26 ];
+        %tmp.33 = lgetv %demi.1;
+        symbol [ demi %tmp.33 126 29 33 ];
+        %tmp.34 = sub %tmp.32 %tmp.33;
+        %tmp.35 = dup %tmp.31;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = dup %tmp.25;
+        %tmp.38 = aputv %tmp.37 1 %tmp.36;
+        %tmp.39 = newa 2;
+        %tmp.40 = lgetv %x1.3;
+        symbol [ x1 %tmp.40 127 13 15 ];
+        %tmp.41 = lgetv %demi.1;
+        symbol [ demi %tmp.41 127 18 22 ];
+        %tmp.42 = sub %tmp.40 %tmp.41;
+        %tmp.43 = dup %tmp.39;
+        %tmp.44 = aputv %tmp.43 0 %tmp.42;
+        %tmp.45 = lgetv %yc;
+        symbol [ yc %tmp.45 127 24 26 ];
+        %tmp.46 = lgetv %demi.1;
+        symbol [ demi %tmp.46 127 29 33 ];
+        %tmp.47 = sub %tmp.45 %tmp.46;
+        %tmp.48 = dup %tmp.44;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        %tmp.50 = dup %tmp.38;
+        %tmp.51 = aputv %tmp.50 2 %tmp.49;
+        %tmp.52 = newa 2;
+        %tmp.53 = lgetv %x1.3;
+        symbol [ x1 %tmp.53 128 13 15 ];
+        %tmp.54 = dup %tmp.52;
+        %tmp.55 = aputv %tmp.54 0 %tmp.53;
+        %tmp.56 = lgetv %yc;
+        symbol [ yc %tmp.56 128 17 19 ];
+        %tmp.57 = dup %tmp.55;
+        %tmp.58 = aputv %tmp.57 1 %tmp.56;
+        %tmp.59 = dup %tmp.51;
+        %tmp.60 = aputv %tmp.59 3 %tmp.58;
+        %tmp.61 = newa 2;
+        %tmp.62 = lgetv %x1.3;
+        symbol [ x1 %tmp.62 129 13 15 ];
+        %tmp.63 = lgetv %demi.1;
+        symbol [ demi %tmp.63 129 18 22 ];
+        %tmp.64 = sub %tmp.62 %tmp.63;
+        %tmp.65 = dup %tmp.61;
+        %tmp.66 = aputv %tmp.65 0 %tmp.64;
+        %tmp.67 = lgetv %yc;
+        symbol [ yc %tmp.67 129 24 26 ];
+        %tmp.68 = lgetv %demi.1;
+        symbol [ demi %tmp.68 129 29 33 ];
+        %tmp.69 = add %tmp.67 %tmp.68;
+        %tmp.70 = dup %tmp.66;
+        %tmp.71 = aputv %tmp.70 1 %tmp.69;
+        %tmp.72 = dup %tmp.60;
+        %tmp.73 = aputv %tmp.72 4 %tmp.71;
+        %tmp.74 = newa 2;
+        %tmp.75 = lgetv %x0.2;
+        symbol [ x0 %tmp.75 130 13 15 ];
+        %tmp.76 = lgetv %demi.1;
+        symbol [ demi %tmp.76 130 18 22 ];
+        %tmp.77 = add %tmp.75 %tmp.76;
+        %tmp.78 = dup %tmp.74;
+        %tmp.79 = aputv %tmp.78 0 %tmp.77;
+        %tmp.80 = lgetv %yc;
+        symbol [ yc %tmp.80 130 24 26 ];
+        %tmp.81 = lgetv %demi.1;
+        symbol [ demi %tmp.81 130 29 33 ];
+        %tmp.82 = add %tmp.80 %tmp.81;
+        %tmp.83 = dup %tmp.79;
+        %tmp.84 = aputv %tmp.83 1 %tmp.82;
+        %tmp.85 = dup %tmp.73;
+        %tmp.86 = aputv %tmp.85 5 %tmp.84;
+        invoke %tmp.14 %tmp.15(%tmp.86);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_120_144_132_4_stop:
+    }
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 135; @symbol_functiondef = [_segmentVertical,135,21,37]; @symbol_param<0> = [dc,135,38,40]; @symbol_param<0>_type<0> = [Dc,135,44,46]; @symbol_param<1> = [xc,135,48,50]; @symbol_param<1>_type<0> = [Lang,135,54,58]; @symbol_param<1>_type<1> = [Numeric,135,59,66]; @symbol_param<2> = [yc,135,68,70]; @symbol_param<2>_type<0> = [Lang,135,74,78]; @symbol_param<2>_type<1> = [Numeric,135,79,86]; @symbol_param<3> = [longueur,135,88,96]; @symbol_param<3>_type<0> = [Lang,135,100,104]; @symbol_param<3>_type<1> = [Numeric,135,105,112]; @symbol_param<4> = [ep,135,114,116]; @symbol_param<4>_type<0> = [Lang,135,120,124]; @symbol_param<4>_type<1> = [Numeric,135,125,132]; ]
+    private
+    function _segmentVertical(dc as Dc, xc as Lang.Numeric, yc as Lang.Numeric, longueur as Lang.Numeric, ep as Lang.Numeric) as Void {
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 136 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_stop" ]
+        %demi.1 = local;
+        symbol [ demi %demi.1 136 12 16 ];
+        %tmp.1 = lgetv %ep;
+        symbol [ ep %tmp.1 136 19 21 ];
+        %tmp.2 = 2;
+        %tmp.3 = div %tmp.1 %tmp.2;
+        lputv %demi.1 %tmp.3;
+        symbol [ demi %demi.1 136 12 16 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 137 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_stop" ]
+        %y0.2 = local;
+        symbol [ y0 %y0.2 137 12 14 ];
+        %tmp.4 = lgetv %yc;
+        symbol [ yc %tmp.4 137 17 19 ];
+        %tmp.5 = lgetv %longueur;
+        symbol [ longueur %tmp.5 137 22 30 ];
+        %tmp.6 = 2;
+        %tmp.7 = div %tmp.5 %tmp.6;
+        %tmp.8 = sub %tmp.4 %tmp.7;
+        lputv %y0.2 %tmp.8;
+        symbol [ y0 %y0.2 137 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 138 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_stop" ]
+        %y1.3 = local;
+        symbol [ y1 %y1.3 138 12 14 ];
+        %tmp.9 = lgetv %yc;
+        symbol [ yc %tmp.9 138 17 19 ];
+        %tmp.10 = lgetv %longueur;
+        symbol [ longueur %tmp.10 138 22 30 ];
+        %tmp.11 = 2;
+        %tmp.12 = div %tmp.10 %tmp.11;
+        %tmp.13 = add %tmp.9 %tmp.12;
+        lputv %y1.3 %tmp.13;
+        symbol [ y1 %y1.3 138 12 14 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 139 8 ]
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 139 8 10 ];
+        symbol [ fillPolygon %tmp.15 139 11 22 ];
+        %tmp.15 = getv function %tmp.14 :fillPolygon;
+        %tmp.16 = newa 6;
+        %tmp.17 = newa 2;
+        %tmp.18 = lgetv %xc;
+        symbol [ xc %tmp.18 140 13 15 ];
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 0 %tmp.18;
+        %tmp.21 = lgetv %y0.2;
+        symbol [ y0 %tmp.21 140 17 19 ];
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 1 %tmp.21;
+        %tmp.24 = dup %tmp.16;
+        %tmp.25 = aputv %tmp.24 0 %tmp.23;
+        %tmp.26 = newa 2;
+        %tmp.27 = lgetv %xc;
+        symbol [ xc %tmp.27 141 13 15 ];
+        %tmp.28 = lgetv %demi.1;
+        symbol [ demi %tmp.28 141 18 22 ];
+        %tmp.29 = add %tmp.27 %tmp.28;
+        %tmp.30 = dup %tmp.26;
+        %tmp.31 = aputv %tmp.30 0 %tmp.29;
+        %tmp.32 = lgetv %y0.2;
+        symbol [ y0 %tmp.32 141 24 26 ];
+        %tmp.33 = lgetv %demi.1;
+        symbol [ demi %tmp.33 141 29 33 ];
+        %tmp.34 = add %tmp.32 %tmp.33;
+        %tmp.35 = dup %tmp.31;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = dup %tmp.25;
+        %tmp.38 = aputv %tmp.37 1 %tmp.36;
+        %tmp.39 = newa 2;
+        %tmp.40 = lgetv %xc;
+        symbol [ xc %tmp.40 142 13 15 ];
+        %tmp.41 = lgetv %demi.1;
+        symbol [ demi %tmp.41 142 18 22 ];
+        %tmp.42 = add %tmp.40 %tmp.41;
+        %tmp.43 = dup %tmp.39;
+        %tmp.44 = aputv %tmp.43 0 %tmp.42;
+        %tmp.45 = lgetv %y1.3;
+        symbol [ y1 %tmp.45 142 24 26 ];
+        %tmp.46 = lgetv %demi.1;
+        symbol [ demi %tmp.46 142 29 33 ];
+        %tmp.47 = sub %tmp.45 %tmp.46;
+        %tmp.48 = dup %tmp.44;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        %tmp.50 = dup %tmp.38;
+        %tmp.51 = aputv %tmp.50 2 %tmp.49;
+        %tmp.52 = newa 2;
+        %tmp.53 = lgetv %xc;
+        symbol [ xc %tmp.53 143 13 15 ];
+        %tmp.54 = dup %tmp.52;
+        %tmp.55 = aputv %tmp.54 0 %tmp.53;
+        %tmp.56 = lgetv %y1.3;
+        symbol [ y1 %tmp.56 143 17 19 ];
+        %tmp.57 = dup %tmp.55;
+        %tmp.58 = aputv %tmp.57 1 %tmp.56;
+        %tmp.59 = dup %tmp.51;
+        %tmp.60 = aputv %tmp.59 3 %tmp.58;
+        %tmp.61 = newa 2;
+        %tmp.62 = lgetv %xc;
+        symbol [ xc %tmp.62 144 13 15 ];
+        %tmp.63 = lgetv %demi.1;
+        symbol [ demi %tmp.63 144 18 22 ];
+        %tmp.64 = sub %tmp.62 %tmp.63;
+        %tmp.65 = dup %tmp.61;
+        %tmp.66 = aputv %tmp.65 0 %tmp.64;
+        %tmp.67 = lgetv %y1.3;
+        symbol [ y1 %tmp.67 144 24 26 ];
+        %tmp.68 = lgetv %demi.1;
+        symbol [ demi %tmp.68 144 29 33 ];
+        %tmp.69 = sub %tmp.67 %tmp.68;
+        %tmp.70 = dup %tmp.66;
+        %tmp.71 = aputv %tmp.70 1 %tmp.69;
+        %tmp.72 = dup %tmp.60;
+        %tmp.73 = aputv %tmp.72 4 %tmp.71;
+        %tmp.74 = newa 2;
+        %tmp.75 = lgetv %xc;
+        symbol [ xc %tmp.75 145 13 15 ];
+        %tmp.76 = lgetv %demi.1;
+        symbol [ demi %tmp.76 145 18 22 ];
+        %tmp.77 = sub %tmp.75 %tmp.76;
+        %tmp.78 = dup %tmp.74;
+        %tmp.79 = aputv %tmp.78 0 %tmp.77;
+        %tmp.80 = lgetv %y0.2;
+        symbol [ y0 %tmp.80 145 24 26 ];
+        %tmp.81 = lgetv %demi.1;
+        symbol [ demi %tmp.81 145 29 33 ];
+        %tmp.82 = add %tmp.80 %tmp.81;
+        %tmp.83 = dup %tmp.79;
+        %tmp.84 = aputv %tmp.83 1 %tmp.82;
+        %tmp.85 = dup %tmp.73;
+        %tmp.86 = aputv %tmp.85 5 %tmp.84;
+        invoke %tmp.14 %tmp.15(%tmp.86);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_135_142_147_4_stop:
+    }
+    [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 150; @symbol_functiondef = [_dessinerPoints,150,21,36]; @symbol_param<0> = [dc,150,37,39]; @symbol_param<0>_type<0> = [Dc,150,43,45]; @symbol_param<1> = [xc,150,47,49]; @symbol_param<1>_type<0> = [Lang,150,53,57]; @symbol_param<1>_type<1> = [Numeric,150,58,65]; @symbol_param<2> = [y,150,67,68]; @symbol_param<2>_type<0> = [Lang,150,72,76]; @symbol_param<2>_type<1> = [Numeric,150,77,84]; @symbol_param<3> = [h,150,86,87]; @symbol_param<3>_type<0> = [Lang,150,91,95]; @symbol_param<3>_type<1> = [Numeric,150,96,103]; @symbol_param<4> = [ep,150,105,107]; @symbol_param<4>_type<0> = [Lang,150,111,115]; @symbol_param<4>_type<1> = [Numeric,150,116,123]; ]
+    private
+    function _dessinerPoints(dc as Dc, xc as Lang.Numeric, y as Lang.Numeric, h as Lang.Numeric, ep as Lang.Numeric) as Void {
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_150_133_154_4_start:
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 151 8 ]
+        [ "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_150_133_154_4_start" "_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_150_133_154_4_stop" ]
+        %r.1 = local;
+        symbol [ r %r.1 151 12 13 ];
+        %tmp.1 = lgetv %ep;
+        symbol [ ep %tmp.1 151 16 18 ];
+        %tmp.2 = 0.35;
+        %tmp.3 = mul %tmp.1 %tmp.2;
+        lputv %r.1 %tmp.3;
+        symbol [ r %r.1 151 12 13 ];
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 152 8 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 152 8 10 ];
+        symbol [ fillRectangle %tmp.5 152 11 24 ];
+        %tmp.5 = getv function %tmp.4 :fillRectangle;
+        %tmp.6 = lgetv %xc;
+        symbol [ xc %tmp.6 152 25 27 ];
+        %tmp.7 = lgetv %r.1;
+        symbol [ r %tmp.7 152 30 31 ];
+        %tmp.8 = sub %tmp.6 %tmp.7;
+        %tmp.9 = lgetv %y;
+        symbol [ y %tmp.9 152 33 34 ];
+        %tmp.10 = lgetv %h;
+        symbol [ h %tmp.10 152 37 38 ];
+        %tmp.11 = 3;
+        %tmp.12 = div %tmp.10 %tmp.11;
+        %tmp.13 = add %tmp.9 %tmp.12;
+        %tmp.14 = lgetv %r.1;
+        symbol [ r %tmp.14 152 45 46 ];
+        %tmp.15 = sub %tmp.13 %tmp.14;
+        %tmp.16 = 2;
+        %tmp.17 = lgetv %r.1;
+        symbol [ r %tmp.17 152 52 53 ];
+        %tmp.18 = mul %tmp.16 %tmp.17;
+        %tmp.19 = 2;
+        %tmp.20 = lgetv %r.1;
+        symbol [ r %tmp.20 152 59 60 ];
+        %tmp.21 = mul %tmp.19 %tmp.20;
+        invoke %tmp.4 %tmp.5(%tmp.8, %tmp.15, %tmp.18, %tmp.21);
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 153 8 ]
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 153 8 10 ];
+        symbol [ fillRectangle %tmp.23 153 11 24 ];
+        %tmp.23 = getv function %tmp.22 :fillRectangle;
+        %tmp.24 = lgetv %xc;
+        symbol [ xc %tmp.24 153 25 27 ];
+        %tmp.25 = lgetv %r.1;
+        symbol [ r %tmp.25 153 30 31 ];
+        %tmp.26 = sub %tmp.24 %tmp.25;
+        %tmp.27 = lgetv %y;
+        symbol [ y %tmp.27 153 33 34 ];
+        %tmp.28 = 2;
+        %tmp.29 = lgetv %h;
+        symbol [ h %tmp.29 153 41 42 ];
+        %tmp.30 = mul %tmp.28 %tmp.29;
+        %tmp.31 = 3;
+        %tmp.32 = div %tmp.30 %tmp.31;
+        %tmp.33 = add %tmp.27 %tmp.32;
+        %tmp.34 = lgetv %r.1;
+        symbol [ r %tmp.34 153 49 50 ];
+        %tmp.35 = sub %tmp.33 %tmp.34;
+        %tmp.36 = 2;
+        %tmp.37 = lgetv %r.1;
+        symbol [ r %tmp.37 153 56 57 ];
+        %tmp.38 = mul %tmp.36 %tmp.37;
+        %tmp.39 = 2;
+        %tmp.40 = lgetv %r.1;
+        symbol [ r %tmp.40 153 63 64 ];
+        %tmp.41 = mul %tmp.39 %tmp.40;
+        invoke %tmp.22 %tmp.23(%tmp.26, %tmp.35, %tmp.38, %tmp.41);
+_home_user_www_garmin_cadran_montre_mamontre_source_mamontreView_mc_150_133_154_4_stop:
     }
 }
 [ @file = "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc"; @line = 1; ]
 <init> {
+[ "/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" 9 6 ]
+    %tmp.42 = newa 10;
+    %tmp.43 = newa 7;
+    %tmp.44 = 1;
+    %tmp.45 = dup %tmp.43;
+    %tmp.46 = aputv %tmp.45 0 %tmp.44;
+    %tmp.47 = 1;
+    %tmp.48 = dup %tmp.46;
+    %tmp.49 = aputv %tmp.48 1 %tmp.47;
+    %tmp.50 = 1;
+    %tmp.51 = dup %tmp.49;
+    %tmp.52 = aputv %tmp.51 2 %tmp.50;
+    %tmp.53 = 1;
+    %tmp.54 = dup %tmp.52;
+    %tmp.55 = aputv %tmp.54 3 %tmp.53;
+    %tmp.56 = 1;
+    %tmp.57 = dup %tmp.55;
+    %tmp.58 = aputv %tmp.57 4 %tmp.56;
+    %tmp.59 = 1;
+    %tmp.60 = dup %tmp.58;
+    %tmp.61 = aputv %tmp.60 5 %tmp.59;
+    %tmp.62 = 0;
+    %tmp.63 = dup %tmp.61;
+    %tmp.64 = aputv %tmp.63 6 %tmp.62;
+    %tmp.65 = dup %tmp.42;
+    %tmp.66 = aputv %tmp.65 0 %tmp.64;
+    %tmp.67 = newa 7;
+    %tmp.68 = 0;
+    %tmp.69 = dup %tmp.67;
+    %tmp.70 = aputv %tmp.69 0 %tmp.68;
+    %tmp.71 = 1;
+    %tmp.72 = dup %tmp.70;
+    %tmp.73 = aputv %tmp.72 1 %tmp.71;
+    %tmp.74 = 1;
+    %tmp.75 = dup %tmp.73;
+    %tmp.76 = aputv %tmp.75 2 %tmp.74;
+    %tmp.77 = 0;
+    %tmp.78 = dup %tmp.76;
+    %tmp.79 = aputv %tmp.78 3 %tmp.77;
+    %tmp.80 = 0;
+    %tmp.81 = dup %tmp.79;
+    %tmp.82 = aputv %tmp.81 4 %tmp.80;
+    %tmp.83 = 0;
+    %tmp.84 = dup %tmp.82;
+    %tmp.85 = aputv %tmp.84 5 %tmp.83;
+    %tmp.86 = 0;
+    %tmp.87 = dup %tmp.85;
+    %tmp.88 = aputv %tmp.87 6 %tmp.86;
+    %tmp.89 = dup %tmp.66;
+    %tmp.90 = aputv %tmp.89 1 %tmp.88;
+    %tmp.91 = newa 7;
+    %tmp.92 = 1;
+    %tmp.93 = dup %tmp.91;
+    %tmp.94 = aputv %tmp.93 0 %tmp.92;
+    %tmp.95 = 1;
+    %tmp.96 = dup %tmp.94;
+    %tmp.97 = aputv %tmp.96 1 %tmp.95;
+    %tmp.98 = 0;
+    %tmp.99 = dup %tmp.97;
+    %tmp.100 = aputv %tmp.99 2 %tmp.98;
+    %tmp.101 = 1;
+    %tmp.102 = dup %tmp.100;
+    %tmp.103 = aputv %tmp.102 3 %tmp.101;
+    %tmp.104 = 1;
+    %tmp.105 = dup %tmp.103;
+    %tmp.106 = aputv %tmp.105 4 %tmp.104;
+    %tmp.107 = 0;
+    %tmp.108 = dup %tmp.106;
+    %tmp.109 = aputv %tmp.108 5 %tmp.107;
+    %tmp.110 = 1;
+    %tmp.111 = dup %tmp.109;
+    %tmp.112 = aputv %tmp.111 6 %tmp.110;
+    %tmp.113 = dup %tmp.90;
+    %tmp.114 = aputv %tmp.113 2 %tmp.112;
+    %tmp.115 = newa 7;
+    %tmp.116 = 1;
+    %tmp.117 = dup %tmp.115;
+    %tmp.118 = aputv %tmp.117 0 %tmp.116;
+    %tmp.119 = 1;
+    %tmp.120 = dup %tmp.118;
+    %tmp.121 = aputv %tmp.120 1 %tmp.119;
+    %tmp.122 = 1;
+    %tmp.123 = dup %tmp.121;
+    %tmp.124 = aputv %tmp.123 2 %tmp.122;
+    %tmp.125 = 1;
+    %tmp.126 = dup %tmp.124;
+    %tmp.127 = aputv %tmp.126 3 %tmp.125;
+    %tmp.128 = 0;
+    %tmp.129 = dup %tmp.127;
+    %tmp.130 = aputv %tmp.129 4 %tmp.128;
+    %tmp.131 = 0;
+    %tmp.132 = dup %tmp.130;
+    %tmp.133 = aputv %tmp.132 5 %tmp.131;
+    %tmp.134 = 1;
+    %tmp.135 = dup %tmp.133;
+    %tmp.136 = aputv %tmp.135 6 %tmp.134;
+    %tmp.137 = dup %tmp.114;
+    %tmp.138 = aputv %tmp.137 3 %tmp.136;
+    %tmp.139 = newa 7;
+    %tmp.140 = 0;
+    %tmp.141 = dup %tmp.139;
+    %tmp.142 = aputv %tmp.141 0 %tmp.140;
+    %tmp.143 = 1;
+    %tmp.144 = dup %tmp.142;
+    %tmp.145 = aputv %tmp.144 1 %tmp.143;
+    %tmp.146 = 1;
+    %tmp.147 = dup %tmp.145;
+    %tmp.148 = aputv %tmp.147 2 %tmp.146;
+    %tmp.149 = 0;
+    %tmp.150 = dup %tmp.148;
+    %tmp.151 = aputv %tmp.150 3 %tmp.149;
+    %tmp.152 = 0;
+    %tmp.153 = dup %tmp.151;
+    %tmp.154 = aputv %tmp.153 4 %tmp.152;
+    %tmp.155 = 1;
+    %tmp.156 = dup %tmp.154;
+    %tmp.157 = aputv %tmp.156 5 %tmp.155;
+    %tmp.158 = 1;
+    %tmp.159 = dup %tmp.157;
+    %tmp.160 = aputv %tmp.159 6 %tmp.158;
+    %tmp.161 = dup %tmp.138;
+    %tmp.162 = aputv %tmp.161 4 %tmp.160;
+    %tmp.163 = newa 7;
+    %tmp.164 = 1;
+    %tmp.165 = dup %tmp.163;
+    %tmp.166 = aputv %tmp.165 0 %tmp.164;
+    %tmp.167 = 0;
+    %tmp.168 = dup %tmp.166;
+    %tmp.169 = aputv %tmp.168 1 %tmp.167;
+    %tmp.170 = 1;
+    %tmp.171 = dup %tmp.169;
+    %tmp.172 = aputv %tmp.171 2 %tmp.170;
+    %tmp.173 = 1;
+    %tmp.174 = dup %tmp.172;
+    %tmp.175 = aputv %tmp.174 3 %tmp.173;
+    %tmp.176 = 0;
+    %tmp.177 = dup %tmp.175;
+    %tmp.178 = aputv %tmp.177 4 %tmp.176;
+    %tmp.179 = 1;
+    %tmp.180 = dup %tmp.178;
+    %tmp.181 = aputv %tmp.180 5 %tmp.179;
+    %tmp.182 = 1;
+    %tmp.183 = dup %tmp.181;
+    %tmp.184 = aputv %tmp.183 6 %tmp.182;
+    %tmp.185 = dup %tmp.162;
+    %tmp.186 = aputv %tmp.185 5 %tmp.184;
+    %tmp.187 = newa 7;
+    %tmp.188 = 1;
+    %tmp.189 = dup %tmp.187;
+    %tmp.190 = aputv %tmp.189 0 %tmp.188;
+    %tmp.191 = 0;
+    %tmp.192 = dup %tmp.190;
+    %tmp.193 = aputv %tmp.192 1 %tmp.191;
+    %tmp.194 = 1;
+    %tmp.195 = dup %tmp.193;
+    %tmp.196 = aputv %tmp.195 2 %tmp.194;
+    %tmp.197 = 1;
+    %tmp.198 = dup %tmp.196;
+    %tmp.199 = aputv %tmp.198 3 %tmp.197;
+    %tmp.200 = 1;
+    %tmp.201 = dup %tmp.199;
+    %tmp.202 = aputv %tmp.201 4 %tmp.200;
+    %tmp.203 = 1;
+    %tmp.204 = dup %tmp.202;
+    %tmp.205 = aputv %tmp.204 5 %tmp.203;
+    %tmp.206 = 1;
+    %tmp.207 = dup %tmp.205;
+    %tmp.208 = aputv %tmp.207 6 %tmp.206;
+    %tmp.209 = dup %tmp.186;
+    %tmp.210 = aputv %tmp.209 6 %tmp.208;
+    %tmp.211 = newa 7;
+    %tmp.212 = 1;
+    %tmp.213 = dup %tmp.211;
+    %tmp.214 = aputv %tmp.213 0 %tmp.212;
+    %tmp.215 = 1;
+    %tmp.216 = dup %tmp.214;
+    %tmp.217 = aputv %tmp.216 1 %tmp.215;
+    %tmp.218 = 1;
+    %tmp.219 = dup %tmp.217;
+    %tmp.220 = aputv %tmp.219 2 %tmp.218;
+    %tmp.221 = 0;
+    %tmp.222 = dup %tmp.220;
+    %tmp.223 = aputv %tmp.222 3 %tmp.221;
+    %tmp.224 = 0;
+    %tmp.225 = dup %tmp.223;
+    %tmp.226 = aputv %tmp.225 4 %tmp.224;
+    %tmp.227 = 0;
+    %tmp.228 = dup %tmp.226;
+    %tmp.229 = aputv %tmp.228 5 %tmp.227;
+    %tmp.230 = 0;
+    %tmp.231 = dup %tmp.229;
+    %tmp.232 = aputv %tmp.231 6 %tmp.230;
+    %tmp.233 = dup %tmp.210;
+    %tmp.234 = aputv %tmp.233 7 %tmp.232;
+    %tmp.235 = newa 7;
+    %tmp.236 = 1;
+    %tmp.237 = dup %tmp.235;
+    %tmp.238 = aputv %tmp.237 0 %tmp.236;
+    %tmp.239 = 1;
+    %tmp.240 = dup %tmp.238;
+    %tmp.241 = aputv %tmp.240 1 %tmp.239;
+    %tmp.242 = 1;
+    %tmp.243 = dup %tmp.241;
+    %tmp.244 = aputv %tmp.243 2 %tmp.242;
+    %tmp.245 = 1;
+    %tmp.246 = dup %tmp.244;
+    %tmp.247 = aputv %tmp.246 3 %tmp.245;
+    %tmp.248 = 1;
+    %tmp.249 = dup %tmp.247;
+    %tmp.250 = aputv %tmp.249 4 %tmp.248;
+    %tmp.251 = 1;
+    %tmp.252 = dup %tmp.250;
+    %tmp.253 = aputv %tmp.252 5 %tmp.251;
+    %tmp.254 = 1;
+    %tmp.255 = dup %tmp.253;
+    %tmp.256 = aputv %tmp.255 6 %tmp.254;
+    %tmp.257 = dup %tmp.234;
+    %tmp.258 = aputv %tmp.257 8 %tmp.256;
+    %tmp.259 = newa 7;
+    %tmp.260 = 1;
+    %tmp.261 = dup %tmp.259;
+    %tmp.262 = aputv %tmp.261 0 %tmp.260;
+    %tmp.263 = 1;
+    %tmp.264 = dup %tmp.262;
+    %tmp.265 = aputv %tmp.264 1 %tmp.263;
+    %tmp.266 = 1;
+    %tmp.267 = dup %tmp.265;
+    %tmp.268 = aputv %tmp.267 2 %tmp.266;
+    %tmp.269 = 1;
+    %tmp.270 = dup %tmp.268;
+    %tmp.271 = aputv %tmp.270 3 %tmp.269;
+    %tmp.272 = 0;
+    %tmp.273 = dup %tmp.271;
+    %tmp.274 = aputv %tmp.273 4 %tmp.272;
+    %tmp.275 = 1;
+    %tmp.276 = dup %tmp.274;
+    %tmp.277 = aputv %tmp.276 5 %tmp.275;
+    %tmp.278 = 1;
+    %tmp.279 = dup %tmp.277;
+    %tmp.280 = aputv %tmp.279 6 %tmp.278;
+    %tmp.281 = dup %tmp.258;
+    %tmp.282 = aputv %tmp.281 9 %tmp.280;
+    putv self :SEGMENTS %tmp.282;
 }

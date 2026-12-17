@@ -2,59 +2,116 @@
 <debugInfo>
     <manifest filename="/home/user/www/garmin-cadran-montre/mamontre/manifest.xml"/>
     <pcToLineNum>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="1" lineNum="26" parent="globals" pc="268435460" symbol="getApp"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="1" lineNum="27" parent="globals" pc="268435470" symbol="getApp"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="2" lineNum="6" parent="globals/mamontreView" pc="268435481" symbol="&lt;init&gt;"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="4" lineNum="5" parent="globals/mamontreApp" pc="268435513" symbol="&lt;init&gt;"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="7" lineNum="13" parent="globals/mamontreView" pc="268435525" symbol="onLayout"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="7" lineNum="14" parent="globals/mamontreView" pc="268435527" symbol="onLayout"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="9" lineNum="8" parent="globals/mamontreView" pc="268435561" symbol="initialize"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="9" lineNum="9" parent="globals/mamontreView" pc="268435563" symbol="initialize"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="24" parent="globals/mamontreView" pc="268435576" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="26" parent="globals/mamontreView" pc="268435579" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="27" parent="globals/mamontreView" pc="268435591" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="28" parent="globals/mamontreView" pc="268435645" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="29" parent="globals/mamontreView" pc="268435669" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="32" parent="globals/mamontreView" pc="268435681" symbol="onUpdate"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="12" lineNum="12" parent="globals/mamontreApp" pc="268435702" symbol="onStart"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="13" lineNum="20" parent="globals/mamontreApp" pc="268435705" symbol="getInitialView"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="13" lineNum="21" parent="globals/mamontreApp" pc="268435707" symbol="getInitialView"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="14" lineNum="7" parent="globals/mamontreApp" pc="268435733" symbol="initialize"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="14" lineNum="8" parent="globals/mamontreApp" pc="268435735" symbol="initialize"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="15" lineNum="16" parent="globals/mamontreApp" pc="268435748" symbol="onStop"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="16" lineNum="13" parent="globals/Rez/Layouts" pc="268435751" symbol="WatchFace"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="16" lineNum="14" parent="globals/Rez/Layouts" pc="268435762" symbol="WatchFace"/>
-        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="16" lineNum="16" parent="globals/Rez/Layouts" pc="268435878" symbol="WatchFace"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="2" lineNum="9" parent="globals" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="4" lineNum="26" parent="globals" pc="268435552" symbol="getApp"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="4" lineNum="27" parent="globals" pc="268435562" symbol="getApp"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="5" lineNum="22" parent="globals/mamontreView" pc="268435573" symbol="&lt;init&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="6" lineNum="7" parent="globals/Rez" pc="268435585" symbol="&lt;init&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="7" lineNum="5" parent="globals/mamontreApp" pc="268435605" symbol="&lt;init&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="10" lineNum="135" parent="globals/mamontreView" pc="268435617" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="10" lineNum="136" parent="globals/mamontreView" pc="268435620" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="10" lineNum="137" parent="globals/mamontreView" pc="268435627" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="10" lineNum="138" parent="globals/mamontreView" pc="268435637" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="10" lineNum="139" parent="globals/mamontreView" pc="268435647" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="29" parent="globals/mamontreView" pc="268435788" symbol="onLayout"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="11" lineNum="30" parent="globals/mamontreView" pc="268435790" symbol="onLayout"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="102" parent="globals/mamontreView" pc="268435824" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="103" parent="globals/mamontreView" pc="268435827" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="104" parent="globals/mamontreView" pc="268435837" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="105" parent="globals/mamontreView" pc="268435844" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="106" parent="globals/mamontreView" pc="268435851" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="107" parent="globals/mamontreView" pc="268435858" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="109" parent="globals/mamontreView" pc="268435868" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="109" parent="globals/mamontreView" pc="268435878" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="110" parent="globals/mamontreView" pc="268435915" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="110" parent="globals/mamontreView" pc="268435926" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="111" parent="globals/mamontreView" pc="268435963" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="111" parent="globals/mamontreView" pc="268435974" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="112" parent="globals/mamontreView" pc="268436011" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="112" parent="globals/mamontreView" pc="268436022" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="113" parent="globals/mamontreView" pc="268436062" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="113" parent="globals/mamontreView" pc="268436073" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="114" parent="globals/mamontreView" pc="268436110" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="114" parent="globals/mamontreView" pc="268436121" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="115" parent="globals/mamontreView" pc="268436158" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="12" lineNum="115" parent="globals/mamontreView" pc="268436169" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="14" lineNum="150" parent="globals/mamontreView" pc="268436210" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="14" lineNum="151" parent="globals/mamontreView" pc="268436213" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="14" lineNum="152" parent="globals/mamontreView" pc="268436223" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="14" lineNum="153" parent="globals/mamontreView" pc="268436259" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="15" lineNum="24" parent="globals/mamontreView" pc="268436299" symbol="initialize"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="15" lineNum="25" parent="globals/mamontreView" pc="268436301" symbol="initialize"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="17" lineNum="120" parent="globals/mamontreView" pc="268436314" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="17" lineNum="121" parent="globals/mamontreView" pc="268436317" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="17" lineNum="122" parent="globals/mamontreView" pc="268436324" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="17" lineNum="123" parent="globals/mamontreView" pc="268436334" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="17" lineNum="124" parent="globals/mamontreView" pc="268436344" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="41" parent="globals/mamontreView" pc="268436485" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="42" parent="globals/mamontreView" pc="268436488" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="44" parent="globals/mamontreView" pc="268436508" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="45" parent="globals/mamontreView" pc="268436520" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="51" parent="globals/mamontreView" pc="268436586" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="52" parent="globals/mamontreView" pc="268436598" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="53" parent="globals/mamontreView" pc="268436606" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="58" parent="globals/mamontreView" pc="268436623" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="59" parent="globals/mamontreView" pc="268436632" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="60" parent="globals/mamontreView" pc="268436641" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="61" parent="globals/mamontreView" pc="268436651" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="62" parent="globals/mamontreView" pc="268436661" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="63" parent="globals/mamontreView" pc="268436671" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="64" parent="globals/mamontreView" pc="268436675" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="65" parent="globals/mamontreView" pc="268436688" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="66" parent="globals/mamontreView" pc="268436698" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="67" parent="globals/mamontreView" pc="268436706" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="68" parent="globals/mamontreView" pc="268436713" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="68" parent="globals/mamontreView" pc="268436720" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="68" parent="globals/mamontreView" pc="268436727" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="68" parent="globals/mamontreView" pc="268436734" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="70" parent="globals/mamontreView" pc="268436744" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="71" parent="globals/mamontreView" pc="268436754" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="73" parent="globals/mamontreView" pc="268436764" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="74" parent="globals/mamontreView" pc="268436775" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="75" parent="globals/mamontreView" pc="268436801" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="76" parent="globals/mamontreView" pc="268436811" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="79" parent="globals/mamontreView" pc="268436819" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="80" parent="globals/mamontreView" pc="268436833" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreView.mc" id="18" lineNum="82" parent="globals/mamontreView" pc="268436861" symbol="onUpdate"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="19" lineNum="12" parent="globals/mamontreApp" pc="268436882" symbol="onStart"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="20" lineNum="20" parent="globals/mamontreApp" pc="268436885" symbol="getInitialView"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="20" lineNum="21" parent="globals/mamontreApp" pc="268436887" symbol="getInitialView"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="21" lineNum="7" parent="globals/mamontreApp" pc="268436913" symbol="initialize"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="21" lineNum="8" parent="globals/mamontreApp" pc="268436915" symbol="initialize"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/source/mamontreApp.mc" id="22" lineNum="16" parent="globals/mamontreApp" pc="268436928" symbol="onStop"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="23" lineNum="13" parent="globals/Rez/Layouts" pc="268436931" symbol="WatchFace"/>
+        <entry filename="/home/user/www/garmin-cadran-montre/mamontre/bin/gen/no-device/source/Rez.mcgen" id="23" lineNum="14" parent="globals/Rez/Layouts" pc="268436941" symbol="WatchFace"/>
     </pcToLineNum>
     <symbolTable>
-        <entry id="6" object="true" symbol="mamontreApp"/>
+        <entry id="7" object="true" symbol="mamontreApp"/>
         <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="11" method="true" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="9" method="true" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="10" symbol="AppName"/>
+        <entry field="true" id="15" symbol="AppName"/>
         <entry id="5" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="12" method="true" symbol="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
         <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
-        <entry field="true" id="8389065" symbol="locY"/>
-        <entry field="true" id="8389064" symbol="locX"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
-        <entry id="8389348" symbol="font"/>
         <entry id="8389275" method="true" symbol="getApp"/>
         <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
-        <entry id="7" object="true" symbol="mamontreView"/>
+        <entry id="8" object="true" symbol="mamontreView"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
         <entry id="8389376" method="true" symbol="onEnterSleep"/>
-        <entry field="true" id="8389063" symbol="identifier"/>
-        <entry id="8389349" symbol="justification"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
         <entry id="8389377" method="true" symbol="onExitSleep"/>
         <entry id="8388644" module="true" symbol="System"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="10" method="true" symbol="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry field="true" id="9" symbol="LauncherIcon"/>
+        <entry field="true" id="14" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
         <entry id="8389350" module="true" symbol="globals"/>
@@ -63,19 +120,63 @@
         <entry id="8389279" method="true" symbol="onStart"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
         <entry id="8389281" method="true" symbol="onStop"/>
-        <entry field="true" id="8389347" symbol="color"/>
-        <entry id="8" module="true" symbol="Layouts"/>
+        <entry id="13" module="true" symbol="Layouts"/>
         <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="6" symbol="SEGMENTS"/>
         <entry id="8388635" module="true" symbol="Application"/>
     </symbolTable>
     <localVars>
-        <entry arg="true" endPc="268435560" name="dc" stackId="1" startPc="268435525"/>
-        <entry arg="true" endPc="268435701" name="dc" stackId="1" startPc="268435576"/>
-        <entry endPc="268435700" name="clockTime" stackId="2" startPc="268435579"/>
-        <entry endPc="268435700" name="timeString" stackId="3" startPc="268435579"/>
-        <entry endPc="268435700" name="view" stackId="4" startPc="268435579"/>
-        <entry arg="true" endPc="268435887" name="dc" stackId="1" startPc="268435751"/>
-        <entry endPc="268435887" name="rez_cmp_local_text_TimeLabel" stackId="2" startPc="268435762"/>
+        <entry arg="true" endPc="268435787" name="dc" stackId="1" startPc="268435617"/>
+        <entry arg="true" endPc="268435787" name="xc" stackId="2" startPc="268435617"/>
+        <entry arg="true" endPc="268435787" name="yc" stackId="3" startPc="268435617"/>
+        <entry arg="true" endPc="268435787" name="longueur" stackId="4" startPc="268435617"/>
+        <entry arg="true" endPc="268435787" name="ep" stackId="5" startPc="268435617"/>
+        <entry endPc="268435786" name="demi" stackId="6" startPc="268435620"/>
+        <entry endPc="268435786" name="y0" stackId="7" startPc="268435620"/>
+        <entry endPc="268435786" name="y1" stackId="8" startPc="268435620"/>
+        <entry arg="true" endPc="268435823" name="dc" stackId="1" startPc="268435788"/>
+        <entry arg="true" endPc="268436209" name="dc" stackId="1" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="x" stackId="2" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="y" stackId="3" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="l" stackId="4" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="h" stackId="5" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="ep" stackId="6" startPc="268435824"/>
+        <entry arg="true" endPc="268436209" name="n" stackId="7" startPc="268435824"/>
+        <entry endPc="268436208" name="seg" stackId="8" startPc="268435827"/>
+        <entry endPc="268436208" name="demi" stackId="9" startPc="268435827"/>
+        <entry endPc="268436208" name="ecart" stackId="10" startPc="268435827"/>
+        <entry endPc="268436208" name="xcGauche" stackId="11" startPc="268435827"/>
+        <entry endPc="268436208" name="xcDroit" stackId="12" startPc="268435827"/>
+        <entry arg="true" endPc="268436298" name="dc" stackId="1" startPc="268436210"/>
+        <entry arg="true" endPc="268436298" name="xc" stackId="2" startPc="268436210"/>
+        <entry arg="true" endPc="268436298" name="y" stackId="3" startPc="268436210"/>
+        <entry arg="true" endPc="268436298" name="h" stackId="4" startPc="268436210"/>
+        <entry arg="true" endPc="268436298" name="ep" stackId="5" startPc="268436210"/>
+        <entry endPc="268436297" name="r" stackId="6" startPc="268436213"/>
+        <entry arg="true" endPc="268436484" name="dc" stackId="1" startPc="268436314"/>
+        <entry arg="true" endPc="268436484" name="xc" stackId="2" startPc="268436314"/>
+        <entry arg="true" endPc="268436484" name="yc" stackId="3" startPc="268436314"/>
+        <entry arg="true" endPc="268436484" name="longueur" stackId="4" startPc="268436314"/>
+        <entry arg="true" endPc="268436484" name="ep" stackId="5" startPc="268436314"/>
+        <entry endPc="268436483" name="demi" stackId="6" startPc="268436317"/>
+        <entry endPc="268436483" name="x0" stackId="7" startPc="268436317"/>
+        <entry endPc="268436483" name="x1" stackId="8" startPc="268436317"/>
+        <entry arg="true" endPc="268436881" name="dc" stackId="1" startPc="268436485"/>
+        <entry endPc="268436880" name="clockTime" stackId="2" startPc="268436488"/>
+        <entry endPc="268436880" name="chiffres" stackId="3" startPc="268436488"/>
+        <entry endPc="268436880" name="largeur" stackId="4" startPc="268436488"/>
+        <entry endPc="268436880" name="hauteur" stackId="5" startPc="268436488"/>
+        <entry endPc="268436880" name="ep" stackId="6" startPc="268436488"/>
+        <entry endPc="268436880" name="lw" stackId="7" startPc="268436488"/>
+        <entry endPc="268436880" name="lh" stackId="8" startPc="268436488"/>
+        <entry endPc="268436880" name="esp" stackId="9" startPc="268436488"/>
+        <entry endPc="268436880" name="total" stackId="10" startPc="268436488"/>
+        <entry endPc="268436880" name="maxL" stackId="11" startPc="268436488"/>
+        <entry endPc="268436740" name="k" stackId="12" startPc="268436706"/>
+        <entry endPc="268436880" name="x" stackId="13" startPc="268436488"/>
+        <entry endPc="268436880" name="y" stackId="14" startPc="268436488"/>
+        <entry endPc="268436880" name="i" stackId="15" startPc="268436775"/>
+        <entry arg="true" endPc="268436943" name="dc" stackId="1" startPc="268436931"/>
     </localVars>
     <annotations>
         <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
@@ -83,24 +184,24 @@
     </annotations>
     <dataEntryOffsetMappings>
         <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
-        <dataEntry label="globals/mamontreView" offset="125" parentId="globals" symbolId="mamontreView" type="class"/>
-        <dataEntry label="globals/Rez" offset="223" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/mamontreApp" offset="276" parentId="globals" symbolId="mamontreApp" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="347" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Layouts" offset="382" parentId="Rez" symbolId="Layouts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="417" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/mamontreView" offset="674" parentId="globals" symbolId="mamontreView" type="class"/>
+        <dataEntry label="globals/Rez" offset="808" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/mamontreApp" offset="861" parentId="globals" symbolId="mamontreApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="932" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="967" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1002" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
-        <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
+        <functionEntry accessMode="public" endPc="268435572" name="getApp" startPc="268435552">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435492" name="&lt;init&gt;" parent="mamontreView" startPc="268435481">
+        <functionEntry accessMode="public" endPc="268435584" name="&lt;init&gt;" parent="mamontreView" startPc="268435573">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="Rez" startPc="268435493">
+        <functionEntry accessMode="public" endPc="268435604" name="&lt;init&gt;" parent="Rez" startPc="268435585">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="mamontreApp" startPc="268435513">
+        <functionEntry accessMode="public" endPc="268435616" name="&lt;init&gt;" parent="mamontreApp" startPc="268435605">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onExitSleep" parent="mamontreView">
@@ -109,20 +210,54 @@
         <functionEntry accessMode="public" name="onShow" parent="mamontreView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435560" name="onLayout" parent="mamontreView" startPc="268435525">
+        <functionEntry accessMode="private" endPc="268435787" name="&lt;globals/mamontreView/&lt;&gt;_segmentVertical&gt;" parent="mamontreView" startPc="268435617">
             <param id="dc"/>
+            <param id="xc"/>
+            <param id="yc"/>
+            <param id="longueur"/>
+            <param id="ep"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435823" name="onLayout" parent="mamontreView" startPc="268435788">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436209" name="&lt;globals/mamontreView/&lt;&gt;_dessinerChiffre&gt;" parent="mamontreView" startPc="268435824">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="l"/>
+            <param id="h"/>
+            <param id="ep"/>
+            <param id="n"/>
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onEnterSleep" parent="mamontreView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435575" name="initialize" parent="mamontreView" startPc="268435561">
+        <functionEntry accessMode="private" endPc="268436298" name="&lt;globals/mamontreView/&lt;&gt;_dessinerPoints&gt;" parent="mamontreView" startPc="268436210">
+            <param id="dc"/>
+            <param id="xc"/>
+            <param id="y"/>
+            <param id="h"/>
+            <param id="ep"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436313" name="initialize" parent="mamontreView" startPc="268436299">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onHide" parent="mamontreView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435701" name="onUpdate" parent="mamontreView" startPc="268435576">
+        <functionEntry accessMode="private" endPc="268436484" name="&lt;globals/mamontreView/&lt;&gt;_segmentHorizontal&gt;" parent="mamontreView" startPc="268436314">
+            <param id="dc"/>
+            <param id="xc"/>
+            <param id="yc"/>
+            <param id="longueur"/>
+            <param id="ep"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436881" name="onUpdate" parent="mamontreView" startPc="268436485">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
@@ -135,21 +270,21 @@
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435704" name="onStart" parent="mamontreApp" startPc="268435702">
+        <functionEntry accessMode="public" endPc="268436884" name="onStart" parent="mamontreApp" startPc="268436882">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435732" name="getInitialView" parent="mamontreApp" startPc="268435705">
+        <functionEntry accessMode="public" endPc="268436912" name="getInitialView" parent="mamontreApp" startPc="268436885">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435747" name="initialize" parent="mamontreApp" startPc="268435733">
+        <functionEntry accessMode="public" endPc="268436927" name="initialize" parent="mamontreApp" startPc="268436913">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435750" name="onStop" parent="mamontreApp" startPc="268435748">
+        <functionEntry accessMode="public" endPc="268436930" name="onStop" parent="mamontreApp" startPc="268436928">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435887" name="WatchFace" parent="Layouts" startPc="268435751">
+        <functionEntry accessMode="public" endPc="268436943" name="WatchFace" parent="Layouts" startPc="268436931">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
